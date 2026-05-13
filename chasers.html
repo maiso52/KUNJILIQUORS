@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kunji Liquors - Available Chasers">
+    <title>Available Chasers | Kunji Liquors</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,800;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+</head>
+<body class="items-bg">
+    
+    <!-- Navigation -->
+        <nav class="navbar scrolled" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-text">KUNJI</span><span class="logo-accent">.LIQUORS</span>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#categories">Categories</a></li>
+                <li><a href="index.html#delivery">Delivery</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+            
+            <a href="index.html#contact" class="btn btn-outline">Order Now</a>
+            
+            <div class="nav-actions">
+                <button class="cart-btn" id="open-cart-btn" aria-label="Open Cart">
+                    <i data-lucide="shopping-cart"></i>
+                    <span class="cart-badge" id="cart-badge">0</span>
+                </button>
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+                    <i data-lucide="sun" class="sun-icon"></i>
+                    <i data-lucide="moon" class="moon-icon"></i>
+                </button>
+                <!-- Mobile Menu Toggle -->
+                <button class="mobile-menu-btn" aria-label="Toggle Menu">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div class="mobile-menu">
+            <ul>
+                <li><a href="index.html#home" class="mobile-link">Home</a></li>
+                <li><a href="index.html#categories" class="mobile-link">Categories</a></li>
+                <li><a href="index.html#delivery" class="mobile-link">Delivery</a></li>
+                <li><a href="index.html#contact" class="mobile-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <h1 class="brand-heading text-accent">Available Chasers</h1>
+            <p class="brand-subtext" style="margin-bottom: 0;">Our curated selection of sodas, tonics, and energy drinks.</p>
+            <a href="index.html" class="card-link mt-4" style="display:inline-flex;"><i data-lucide="arrow-left"></i> Back to Home</a>
+        </div>
+    </header>
+
+    <!-- Products Grid -->
+    <section class="section-padding">
+        <div class="container">
+                        <div class="sort-container">
+                <label for="sort-select">Sort By:</label>
+                <select id="sort-select" class="sort-select">
+                    <option value="default">Default</option>
+                    <option value="price-asc">Price: Low to High</option>
+                    <option value="price-desc">Price: High to Low</option>
+                    <option value="name-asc">Name: A to Z</option>
+                    <option value="name-desc">Name: Z to A</option>
+                </select>
+            </div>
+            <div class="categories-grid" style="grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));">
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/coke.jpeg" alt="Coke" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Coke ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Coke</h3>
+                        <p>Ksh 200</p>
+                        <p class="cart-item-price mb-4">KES 1</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Coke" data-price="1">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/fanta-orange.jpeg" alt="Fanta Orange" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Fanta Orange ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Fanta Orange</h3>
+                        <p>Ksh 200</p>
+                        <p class="cart-item-price mb-4">KES 1</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Fanta Orange" data-price="1">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/fanta-pineapple.jpeg" alt="Fanta Pineapple" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Fanta Pineapple ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Fanta Pineapple</h3>
+                        <p>Ksh 250</p>
+                        <p class="cart-item-price mb-4">KES 2</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Fanta Pineapple" data-price="2">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/sprite.jpeg" alt="Sprite" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Sprite ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Sprite</h3>
+                        <p>Ksh 200</p>
+                        <p class="cart-item-price mb-4">KES 1</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Sprite" data-price="1">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/lime-juice.jpeg" alt="Lime Juice" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Lime Juice ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Lime Juice</h3>
+                        <p>Ksh 300</p>
+                        <p class="cart-item-price mb-4">KES 15</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Lime Juice" data-price="15">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/delmonte-apple.jpeg" alt="Delmonte Apple" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Delmonte Apple ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Delmonte Apple</h3>
+                        <p>Ksh 300</p>
+                        <p class="cart-item-price mb-4">KES 1</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Delmonte Apple" data-price="1">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/delmonte-mixed-berry.jpeg" alt="Delmonte Mixed Berry" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Delmonte Mixed Berry ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Delmonte Mixed Berry</h3>
+                        <p>Ksh 350</p>
+                        <p class="cart-item-price mb-4">KES 1</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Delmonte Mixed Berry" data-price="1">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/delmonte-orange.jpeg" alt="Delmonte Orange" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Delmonte Orange ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Delmonte Orange</h3>
+                        <p>Ksh 350</p>
+                        <p class="cart-item-price mb-4">KES 1</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Delmonte Orange" data-price="1">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/delmonte-pineapple.jpeg" alt="Delmonte Pineapple" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Delmonte Pineapple ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Delmonte Pineapple</h3>
+                        <p>Ksh 350</p>
+                        <p class="cart-item-price mb-4">KES 1</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Delmonte Pineapple" data-price="1">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/delmonte-tropical.jpeg" alt="Delmonte Tropical" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Delmonte Tropical ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Delmonte Tropical</h3>
+                        <p>Ksh 350</p>
+                        <p class="cart-item-price mb-4">KES 1</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Delmonte Tropical" data-price="1">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/coke-zero.jpeg" alt="Coke Zero" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Coke Zero ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Coke Zero</h3>
+                        <p>Ksh 200</p>
+                        <p class="cart-item-price mb-4">KES 1</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Coke Zero" data-price="1">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/krest.jpeg" alt="Krest" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Krest ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Krest</h3>
+                        <p>Ksh 200</p>
+                        <p class="cart-item-price mb-4">KES 1</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Krest" data-price="1">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/delmonte-mango.jpeg" alt="Delmonte Mango" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Delmonte Mango ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Delmonte Mango</h3>
+                        <p>Ksh 350</p>
+                        <p class="cart-item-price mb-4">KES 1</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Delmonte Mango" data-price="1">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/delmonte-passion.jpeg" alt="Delmonte Passion" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Delmonte Passion ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Delmonte Passion</h3>
+                        <p>Ksh 350</p>
+                        <p class="cart-item-price mb-4">KES 1</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Delmonte Passion" data-price="1">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/delmonte-peach.jpeg" alt="Delmonte Peach" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Delmonte Peach ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Delmonte Peach</h3>
+                        <p>Ksh 300</p>
+                        <p class="cart-item-price mb-4">KES 1</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Delmonte Peach" data-price="1">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/delmonte-pineapple-&-orange.jpeg" alt="Delmonte Pineapple &..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Delmonte Pineapple &... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Delmonte Pineapple &...</h3>
+                        <p>Ksh 300</p>
+                        <p class="cart-item-price mb-4">KES 1</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Delmonte Pineapple &..." data-price="1">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/schweppes-soda-water.jpeg" alt="Schweppes Soda Water" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Schweppes Soda Water ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Schweppes Soda Water</h3>
+                        <p>Ksh 100</p>
+                        <p class="cart-item-price mb-4">KES 500</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Schweppes Soda Water" data-price="500">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/schweppes-tonic-water.jpeg" alt="Schweppes Tonic Wate..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Schweppes Tonic Wate... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Schweppes Tonic Wate...</h3>
+                        <p>Ksh 200</p>
+                        <p class="cart-item-price mb-4">KES 500</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Schweppes Tonic Wate..." data-price="500">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/Stoney-Tangawizi.jpeg" alt="Stoney Tangawizi" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Stoney Tangawizi ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Stoney Tangawizi</h3>
+                        <p>Ksh 200</p>
+                        <p class="cart-item-price mb-4">KES 1</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Stoney Tangawizi" data-price="1">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/fitch-&-leedes-pink-tonic.jpeg" alt="Fitch & Leedes Pink ..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Fitch & Leedes Pink ... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Fitch & Leedes Pink ...</h3>
+                        <p>Ksh 300</p>
+                        <p class="cart-item-price mb-4">KES 200</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Fitch & Leedes Pink ..." data-price="200">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/kenya-orginal-rose-and-cucumber-tonic-water.jpeg" alt="Kenya Orginal Rose A..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Kenya Orginal Rose A... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Kenya Orginal Rose A...</h3>
+                        <p>Ksh 299</p>
+                        <p class="cart-item-price mb-4">KES 330</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Kenya Orginal Rose A..." data-price="330">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/fanta-passion.jpeg" alt="Fanta Passion" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Fanta Passion ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Fanta Passion</h3>
+                        <p>Ksh 200</p>
+                        <p class="cart-item-price mb-4">KES 1</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Fanta Passion" data-price="1">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/Schweppes.jpeg" alt="Schweppes" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Schweppes ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Schweppes</h3>
+                        <p>Ksh 150</p>
+                        <p class="cart-item-price mb-4">KES 330</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Schweppes" data-price="330">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/minute-maid-orange.jpeg" alt="Minute Maid Orange" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Minute Maid Orange ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Minute Maid Orange</h3>
+                        <p>Ksh 250</p>
+                        <p class="cart-item-price mb-4">KES 1</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Minute Maid Orange" data-price="1">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/minute-maid-mango.jpeg" alt="Minute Maid Mango" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Minute Maid Mango ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Minute Maid Mango</h3>
+                        <p>Ksh 250</p>
+                        <p class="cart-item-price mb-4">KES 1</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Minute Maid Mango" data-price="1">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/minute-maid-pineapple.jpeg" alt="Minute Maid Pineappl..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Minute Maid Pineappl... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Minute Maid Pineappl...</h3>
+                        <p>Ksh 250</p>
+                        <p class="cart-item-price mb-4">KES 1</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Minute Maid Pineappl..." data-price="1">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/minute-maid-tropical.jpeg" alt="Minute Maid Tropical" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Minute Maid Tropical ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Minute Maid Tropical</h3>
+                        <p>Ksh 250</p>
+                        <p class="cart-item-price mb-4">KES 1</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Minute Maid Tropical" data-price="1">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/UOO-ice cubes.jpg" alt="Ice Cubes Bag" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Ice Cubes Bag ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Ice Cubes Bag</h3>
+                        <p>Ksh 300</p>
+                        <p class="cart-item-price mb-4">KES 1</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Ice Cubes Bag" data-price="1">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/ylU-safari water.jpg" alt="Safari Water" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Safari Water ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Safari Water</h3>
+                        <p>Ksh 100</p>
+                        <p class="cart-item-price mb-4">KES 1</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Safari Water" data-price="1">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/lgZ-dasani water.jpg" alt="Dasani Water" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Dasani Water ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Dasani Water</h3>
+                        <p>Ksh 100</p>
+                        <p class="cart-item-price mb-4">KES 1</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Dasani Water" data-price="1">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/2yC-keringet sparkling water.jpg" alt="Keringet Sparkling W..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Keringet Sparkling W... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Keringet Sparkling W...</h3>
+                        <p>Ksh 200</p>
+                        <p class="cart-item-price mb-4">KES 1</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Keringet Sparkling W..." data-price="1">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/F9M-keringet water.jpg" alt="Keringet Water" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Keringet Water ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Keringet Water</h3>
+                        <p>Ksh 100</p>
+                        <p class="cart-item-price mb-4">KES 1</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Keringet Water" data-price="1">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/9xT-fanta-orange-can.webp" alt="Fanta Orange Can" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Fanta Orange Can ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Fanta Orange Can</h3>
+                        <p>Ksh 150</p>
+                        <p class="cart-item-price mb-4">KES 330</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Fanta Orange Can" data-price="330">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/Bcj-coke-can.webp" alt="Coke Can" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Coke Can ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Coke Can</h3>
+                        <p>Ksh 150</p>
+                        <p class="cart-item-price mb-4">KES 330</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Coke Can" data-price="330">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/Jue-sprite-can.webp" alt="Sprite Can" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Sprite Can ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Sprite Can</h3>
+                        <p>Ksh 150</p>
+                        <p class="cart-item-price mb-4">KES 330</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Sprite Can" data-price="330">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/elA-5449000131805.webp" alt="Coke Zero Can" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Coke Zero Can ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Coke Zero Can</h3>
+                        <p>Ksh 150</p>
+                        <p class="cart-item-price mb-4">KES 330</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Coke Zero Can" data-price="330">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/67J-Schweppes-Tonic-Water-320ML.jpg" alt="Indian Tonic Shweppe..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Indian Tonic Shweppe... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Indian Tonic Shweppe...</h3>
+                        <p>Ksh 200</p>
+                        <p class="cart-item-price mb-4">KES 330</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Indian Tonic Shweppe..." data-price="330">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/monster-energy.jpeg" alt="Monster Energy" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Monster Energy ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Monster Energy</h3>
+                        <p>330 ml</p>
+                        <p class="cart-item-price mb-4">KES 0</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Monster Energy" data-price="0">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/red-bull.jpeg" alt="Red Bull" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Red Bull ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Red Bull</h3>
+                        <p>250 ml</p>
+                        <p class="cart-item-price mb-4">KES 0</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Red Bull" data-price="0">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/shark-energy.jpeg" alt="Shark Energy" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Shark Energy ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Shark Energy</h3>
+                        <p>330 ml</p>
+                        <p class="cart-item-price mb-4">KES 0</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Shark Energy" data-price="0">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo" style="margin-bottom: 2rem;">
+                    <span class="logo-text">KUNJI</span><span class="logo-accent">.LIQUORS</span>
+                </div>
+            </div>
+            <div class="footer-bottom" style="padding-top: 0; border-top: none;">
+                &copy; <span id="current-year"></span> Kunji Liquors. All rights reserved. <br>
+                <small>Drink responsibly. 18+ only.</small>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+    </script>
+    <!-- Cart Drawer -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button class="close-cart-btn" id="close-cart-btn"><i data-lucide="x"></i></button>
+        </div>
+        <div class="cart-items" id="cart-items-container">
+            <!-- Items will be injected here -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total-row">
+                <span>Total:</span>
+                <span id="cart-total-price">KES 0</span>
+            </div>
+            <button class="btn btn-primary full-width" id="checkout-btn">Checkout via WhatsApp</button>
+        </div>
+    </div>
+</body>
+</html>
+
+

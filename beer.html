@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kunji Liquors - Available Beer">
+    <title>Available Beer | Kunji Liquors</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,800;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+</head>
+<body class="items-bg">
+    
+    <!-- Navigation -->
+        <nav class="navbar scrolled" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-text">KUNJI</span><span class="logo-accent">.LIQUORS</span>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#categories">Categories</a></li>
+                <li><a href="index.html#delivery">Delivery</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+            
+            <a href="index.html#contact" class="btn btn-outline">Order Now</a>
+            
+            <div class="nav-actions">
+                <button class="cart-btn" id="open-cart-btn" aria-label="Open Cart">
+                    <i data-lucide="shopping-cart"></i>
+                    <span class="cart-badge" id="cart-badge">0</span>
+                </button>
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+                    <i data-lucide="sun" class="sun-icon"></i>
+                    <i data-lucide="moon" class="moon-icon"></i>
+                </button>
+                <!-- Mobile Menu Toggle -->
+                <button class="mobile-menu-btn" aria-label="Toggle Menu">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div class="mobile-menu">
+            <ul>
+                <li><a href="index.html#home" class="mobile-link">Home</a></li>
+                <li><a href="index.html#categories" class="mobile-link">Categories</a></li>
+                <li><a href="index.html#delivery" class="mobile-link">Delivery</a></li>
+                <li><a href="index.html#contact" class="mobile-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <h1 class="brand-heading text-accent">Available Beer</h1>
+            <p class="brand-subtext" style="margin-bottom: 0;">Our curated selection of local and imported beers.</p>
+            <a href="index.html" class="card-link mt-4" style="display:inline-flex;"><i data-lucide="arrow-left"></i> Back to Home</a>
+        </div>
+    </header>
+
+    <!-- Products Grid -->
+    <section class="section-padding">
+        <div class="container">
+                        <div class="sort-container">
+                <label for="sort-select">Sort By:</label>
+                <select id="sort-select" class="sort-select">
+                    <option value="default">Default</option>
+                    <option value="price-asc">Price: Low to High</option>
+                    <option value="price-desc">Price: High to Low</option>
+                    <option value="name-asc">Name: A to Z</option>
+                    <option value="name-desc">Name: Z to A</option>
+                </select>
+            </div>
+            <div class="categories-grid" style="grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));">
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/7Ey-guiness can.jpg" alt="Guinness" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Guinness ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Guinness</h3>
+                        <p>stout beer     | 6.5%</p>
+                        <p class="cart-item-price mb-4">KES 2,400</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Guinness" data-price="2400">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/tusker-lager.jpeg" alt="Tusker Lager" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Tusker Lager ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Tusker Lager</h3>
+                        <p>lager beer     | 4.2%</p>
+                        <p class="cart-item-price mb-4">KES 2,400</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Tusker Lager" data-price="2400">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/tusker-lite.jpeg" alt="Tusker Lite" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Tusker Lite ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Tusker Lite</h3>
+                        <p>lite beer     | 4%</p>
+                        <p class="cart-item-price mb-4">KES 2,400</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Tusker Lite" data-price="2400">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/tusker-malt.jpeg" alt="Tusker Malt" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Tusker Malt ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Tusker Malt</h3>
+                        <p>malt beer     | 4.5%</p>
+                        <p class="cart-item-price mb-4">KES 2,400</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Tusker Malt" data-price="2400">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/tusker-cider.jpeg" alt="Tusker Cider" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Tusker Cider ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Tusker Cider</h3>
+                        <p>cider beer     | 4.5%</p>
+                        <p class="cart-item-price mb-4">KES 2,400</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Tusker Cider" data-price="2400">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/white-cap.jpeg" alt="White Cap" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: White Cap ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>White Cap</h3>
+                        <p>lager beer     | 4.2%</p>
+                        <p class="cart-item-price mb-4">KES 2,400</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="White Cap" data-price="2400">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/plisner.jpeg" alt="Pilsner" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Pilsner ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Pilsner</h3>
+                        <p>lager beer     | 4.5%</p>
+                        <p class="cart-item-price mb-4">KES 1,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Pilsner" data-price="1999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/desperados-can.jpeg" alt="Desperados Can" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Desperados Can ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Desperados Can</h3>
+                        <p>lager beer     | 5.9%</p>
+                        <p class="cart-item-price mb-4">KES 1,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Desperados Can" data-price="1499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/desperados-bottle.jpeg" alt="Desperados Bottle" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Desperados Bottle ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Desperados Bottle</h3>
+                        <p>lager beer     | 5.9%</p>
+                        <p class="cart-item-price mb-4">KES 2,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Desperados Bottle" data-price="2499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/bavaria-original.jpeg" alt="Bavaria Original" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Bavaria Original ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Bavaria Original</h3>
+                        <p>strong beer     | 8.6%</p>
+                        <p class="cart-item-price mb-4">KES 2,400</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Bavaria Original" data-price="2400">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/bavalia-black.jpeg" alt="Bavalia Black" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Bavalia Black ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Bavalia Black</h3>
+                        <p>strong beer     | 7.9%</p>
+                        <p class="cart-item-price mb-4">KES 1,799</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Bavalia Black" data-price="1799">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/IQD-smirnoff ice double black with guarana.webp" alt="Smirnoff Ice Double ..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Smirnoff Ice Double ... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Smirnoff Ice Double ...</h3>
+                        <p>alcopops     | 4.7%</p>
+                        <p class="cart-item-price mb-4">KES 1,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Smirnoff Ice Double ..." data-price="1999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/heineken-can.jpeg" alt="Heineken Can" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Heineken Can ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Heineken Can</h3>
+                        <p>lager beer     | 5%</p>
+                        <p class="cart-item-price mb-4">KES 2,400</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Heineken Can" data-price="2400">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/heineken-bottle.jpeg" alt="Heineken Bottle" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Heineken Bottle ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Heineken Bottle</h3>
+                        <p>lager beer     | 5%</p>
+                        <p class="cart-item-price mb-4">KES 2,400</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Heineken Bottle" data-price="2400">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/carlsberg-can.jpeg" alt="Carlsberg Can" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Carlsberg Can ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Carlsberg Can</h3>
+                        <p>lager beer     | 5%</p>
+                        <p class="cart-item-price mb-4">KES 1,799</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Carlsberg Can" data-price="1799">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/carlsberg-bottle.jpeg" alt="Carlsberg Bottle" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Carlsberg Bottle ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Carlsberg Bottle</h3>
+                        <p>lager beer     | 5%</p>
+                        <p class="cart-item-price mb-4">KES 1,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Carlsberg Bottle" data-price="1499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/faxe.jpeg" alt="Faxe 10" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Faxe 10 ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Faxe 10</h3>
+                        <p>strong beer     | 10%</p>
+                        <p class="cart-item-price mb-4">KES 2,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Faxe 10" data-price="2499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/snapp-.jpeg" alt="Snapp" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Snapp ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Snapp</h3>
+                        <p>alcopops     | 4.5%</p>
+                        <p class="cart-item-price mb-4">KES 1,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Snapp" data-price="1999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/tuborg.jpeg" alt="Tuborg" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Tuborg ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Tuborg</h3>
+                        <p>lager beer     | 4.6%</p>
+                        <p class="cart-item-price mb-4">KES 2,400</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Tuborg" data-price="2400">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/savanna-cider.jpeg" alt="Savanna Dry" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Savanna Dry ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Savanna Dry</h3>
+                        <p>cider beer     | 6%</p>
+                        <p class="cart-item-price mb-4">KES 2,400</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Savanna Dry" data-price="2400">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/snapp-can.jpeg" alt="Snapp Can" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Snapp Can ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Snapp Can</h3>
+                        <p>alcopops     | 4.5%</p>
+                        <p class="cart-item-price mb-4">KES 1,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Snapp Can" data-price="1499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/atlas-12.jpeg" alt="Atlas 12" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Atlas 12 ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Atlas 12</h3>
+                        <p>strong beer     | 12%</p>
+                        <p class="cart-item-price mb-4">KES 2,500</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Atlas 12" data-price="2500">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/atlas-16.jpeg" alt="Atlas 16" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Atlas 16 ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Atlas 16</h3>
+                        <p>lager beer     | 16%</p>
+                        <p class="cart-item-price mb-4">KES 2,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Atlas 16" data-price="2499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/atlas-10-.jpeg" alt="Atlas 10" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Atlas 10 ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Atlas 10</h3>
+                        <p>strong beer     | 10%</p>
+                        <p class="cart-item-price mb-4">KES 2,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Atlas 10" data-price="2499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/corona.jpeg" alt="Corona" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Corona ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Corona</h3>
+                        <p>lager beer     | 4.5%</p>
+                        <p class="cart-item-price mb-4">KES 2,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Corona" data-price="2999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/hunters-dry.jpeg" alt="Hunters Dry" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Hunters Dry ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Hunters Dry</h3>
+                        <p>cider beer     | 5.5%</p>
+                        <p class="cart-item-price mb-4">KES 2,400</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Hunters Dry" data-price="2400">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/hunters-gold.jpeg" alt="Hunters Gold" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Hunters Gold ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Hunters Gold</h3>
+                        <p>cider beer     | 5.5%</p>
+                        <p class="cart-item-price mb-4">KES 2,400</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Hunters Gold" data-price="2400">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/ehu-smirnoff-black-ice.webp" alt="Smirnoff Ice Black" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Smirnoff Ice Black ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Smirnoff Ice Black</h3>
+                        <p>alcopops     | 4.5%</p>
+                        <p class="cart-item-price mb-4">KES 1,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Smirnoff Ice Black" data-price="1999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/sikera-apple-cider.jpeg" alt="Sikera Apple Cider" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Sikera Apple Cider ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Sikera Apple Cider</h3>
+                        <p>cider beer     | 4.5%</p>
+                        <p class="cart-item-price mb-4">KES 1,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Sikera Apple Cider" data-price="1499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/OFC-guiness hop house can.jpg" alt="Guinness Hop House" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Guinness Hop House ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Guinness Hop House</h3>
+                        <p>lager beer     | 4.1%</p>
+                        <p class="cart-item-price mb-4">KES 1,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Guinness Hop House" data-price="1999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/Kp5-balozi can.jpg" alt="Balozi" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Balozi ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Balozi</h3>
+                        <p>lager beer     | 4.2%</p>
+                        <p class="cart-item-price mb-4">KES 2,399</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Balozi" data-price="2399">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/CEg-oj 16 can.jpg" alt="Oj 16" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Oj 16 ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Oj 16</h3>
+                        <p>strong beer     | 16%</p>
+                        <p class="cart-item-price mb-4">KES 3,000</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Oj 16" data-price="3000">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/Pra-sandtrap ipa beer.jpg" alt="Sandtrap Ipa Craft B..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Sandtrap Ipa Craft B... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Sandtrap Ipa Craft B...</h3>
+                        <p>7%</p>
+                        <p class="cart-item-price mb-4">KES 2,400</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Sandtrap Ipa Craft B..." data-price="2400">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/Oat-karibrew craft beer.jpg" alt="Karibrew Craft Beer" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Karibrew Craft Beer ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Karibrew Craft Beer</h3>
+                        <p>5.3%</p>
+                        <p class="cart-item-price mb-4">KES 1,799</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Karibrew Craft Beer" data-price="1799">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/84i-heineken 0.jpg" alt="Heineken Zero" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Heineken Zero ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Heineken Zero</h3>
+                        <p>0%</p>
+                        <p class="cart-item-price mb-4">KES 2,400</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Heineken Zero" data-price="2400">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/17Z-guiness smooth.jpg" alt="Guinness Smooth" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Guinness Smooth ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Guinness Smooth</h3>
+                        <p>malt beer     | 4.5%</p>
+                        <p class="cart-item-price mb-4">KES 1,799</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Guinness Smooth" data-price="1799">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/CXa-budweiser beer can.jpg" alt="Budweiser Beer Can" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Budweiser Beer Can ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Budweiser Beer Can</h3>
+                        <p>lager beer     | 5%</p>
+                        <p class="cart-item-price mb-4">KES 1,799</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Budweiser Beer Can" data-price="1799">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/vwY-bavaria smalt original zero.jpg" alt="Bavaria Smalt Origin..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Bavaria Smalt Origin... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Bavaria Smalt Origin...</h3>
+                        <p>0%</p>
+                        <p class="cart-item-price mb-4">KES 2,400</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Bavaria Smalt Origin..." data-price="2400">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/YqU-heineken 5 litre.jpg" alt="Heineken 5 Litres" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Heineken 5 Litres ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Heineken 5 Litres</h3>
+                        <p>lager beer     | 5%</p>
+                        <p class="cart-item-price mb-4">KES 6,000</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Heineken 5 Litres" data-price="6000">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/4Sx-jack daniels apple tonic.jpg" alt="Jack Daniel'S Apple ..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Jack Daniel'S Apple ... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Jack Daniel'S Apple ...</h3>
+                        <p>alcopops     | 5%</p>
+                        <p class="cart-item-price mb-4">KES 3,600</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Jack Daniel'S Apple ..." data-price="3600">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/Zvg-jack daniels honey lemonade.jpg" alt="Jack Daniel'S Honey ..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Jack Daniel'S Honey ... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Jack Daniel'S Honey ...</h3>
+                        <p>alcopops     | 5%</p>
+                        <p class="cart-item-price mb-4">KES 3,600</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Jack Daniel'S Honey ..." data-price="3600">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/zqT-bacardi breezer lime.jpg" alt="Bacardi Breezer Lime" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Bacardi Breezer Lime ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Bacardi Breezer Lime</h3>
+                        <p>alcopops     | 4%</p>
+                        <p class="cart-item-price mb-4">KES 1,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Bacardi Breezer Lime" data-price="1999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/C2b-bacardi breezer peach.jpg" alt="Bacardi Breezer Peac..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Bacardi Breezer Peac... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Bacardi Breezer Peac...</h3>
+                        <p>alcopops     | 4%</p>
+                        <p class="cart-item-price mb-4">KES 1,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Bacardi Breezer Peac..." data-price="1999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/HCo-bacardi breezer pineapple.jpg" alt="Bacardi Breezer Pine..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Bacardi Breezer Pine... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Bacardi Breezer Pine...</h3>
+                        <p>alcopops     | 4%</p>
+                        <p class="cart-item-price mb-4">KES 1,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Bacardi Breezer Pine..." data-price="1999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/8tA-bacardi breezer watermelon.jpg" alt="Bacardi Breezer Wate..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Bacardi Breezer Wate... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Bacardi Breezer Wate...</h3>
+                        <p>alcopops     | 4%</p>
+                        <p class="cart-item-price mb-4">KES 1,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Bacardi Breezer Wate..." data-price="1999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/8jt-oj 8,5.jpg" alt="Oj 8.5" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Oj 8.5 ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Oj 8.5</h3>
+                        <p>lager beer     | 8.5%</p>
+                        <p class="cart-item-price mb-4">KES 1,800</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Oj 8.5" data-price="1800">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/Oga-images (44).jpeg" alt="Kenya Original Ginge..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Kenya Original Ginge... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Kenya Original Ginge...</h3>
+                        <p>alcopops     | 4%</p>
+                        <p class="cart-item-price mb-4">KES 2,400</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Kenya Original Ginge..." data-price="2400">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/blD-images (50).jpeg" alt="Golden Rump Craft Be..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Golden Rump Craft Be... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Golden Rump Craft Be...</h3>
+                        <p>cider beer     | 4.5%</p>
+                        <p class="cart-item-price mb-4">KES 2,400</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Golden Rump Craft Be..." data-price="2400">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/JEF-download.jpeg" alt="Ko Cider" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Ko Cider ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Ko Cider</h3>
+                        <p>cider beer     | 5.5%</p>
+                        <p class="cart-item-price mb-4">KES 2,400</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Ko Cider" data-price="2400">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/ruw-Leffe-Blonde-Beer-330-ML.png" alt="Leffe" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Leffe ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Leffe</h3>
+                        <p>lager beer     | 6%</p>
+                        <p class="cart-item-price mb-4">KES 500</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Leffe" data-price="500">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/NCr-manyatta beer.jpg" alt="Manyatta Beer" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Manyatta Beer ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Manyatta Beer</h3>
+                        <p>alcopops     | 5%</p>
+                        <p class="cart-item-price mb-4">KES 2,400</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Manyatta Beer" data-price="2400">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/S6o-smirnoff pineapple punch.jpg" alt="Smirnoff Pineapple P..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Smirnoff Pineapple P... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Smirnoff Pineapple P...</h3>
+                        <p>alcopops     | 5%</p>
+                        <p class="cart-item-price mb-4">KES 2,400</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Smirnoff Pineapple P..." data-price="2400">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo" style="margin-bottom: 2rem;">
+                    <span class="logo-text">KUNJI</span><span class="logo-accent">.LIQUORS</span>
+                </div>
+            </div>
+            <div class="footer-bottom" style="padding-top: 0; border-top: none;">
+                &copy; <span id="current-year"></span> Kunji Liquors. All rights reserved. <br>
+                <small>Drink responsibly. 18+ only.</small>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+    </script>
+    <!-- Cart Drawer -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button class="close-cart-btn" id="close-cart-btn"><i data-lucide="x"></i></button>
+        </div>
+        <div class="cart-items" id="cart-items-container">
+            <!-- Items will be injected here -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total-row">
+                <span>Total:</span>
+                <span id="cart-total-price">KES 0</span>
+            </div>
+            <button class="btn btn-primary full-width" id="checkout-btn">Checkout via WhatsApp</button>
+        </div>
+    </div>
+</body>
+</html>
+
+

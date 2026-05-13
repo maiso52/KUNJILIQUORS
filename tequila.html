@@ -1,0 +1,1585 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kunji Liquors - Available Tequila">
+    <title>Available Tequila | Kunji Liquors</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,800;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+</head>
+<body class="items-bg">
+    
+    <!-- Navigation -->
+        <nav class="navbar scrolled" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-text">KUNJI</span><span class="logo-accent">.LIQUORS</span>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#categories">Categories</a></li>
+                <li><a href="index.html#delivery">Delivery</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+            
+            <a href="index.html#contact" class="btn btn-outline">Order Now</a>
+            
+            <div class="nav-actions">
+                <button class="cart-btn" id="open-cart-btn" aria-label="Open Cart">
+                    <i data-lucide="shopping-cart"></i>
+                    <span class="cart-badge" id="cart-badge">0</span>
+                </button>
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+                    <i data-lucide="sun" class="sun-icon"></i>
+                    <i data-lucide="moon" class="moon-icon"></i>
+                </button>
+                <!-- Mobile Menu Toggle -->
+                <button class="mobile-menu-btn" aria-label="Toggle Menu">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div class="mobile-menu">
+            <ul>
+                <li><a href="index.html#home" class="mobile-link">Home</a></li>
+                <li><a href="index.html#categories" class="mobile-link">Categories</a></li>
+                <li><a href="index.html#delivery" class="mobile-link">Delivery</a></li>
+                <li><a href="index.html#contact" class="mobile-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <h1 class="brand-heading text-accent">Available Tequila</h1>
+            <p class="brand-subtext" style="margin-bottom: 0;">Our curated selection of premium tequilas.</p>
+            <a href="index.html" class="card-link mt-4" style="display:inline-flex;"><i data-lucide="arrow-left"></i> Back to Home</a>
+        </div>
+    </header>
+
+    <!-- Products Grid -->
+    <section class="section-padding">
+        <div class="container">
+                        <div class="sort-container">
+                <label for="sort-select">Sort By:</label>
+                <select id="sort-select" class="sort-select">
+                    <option value="default">Default</option>
+                    <option value="price-asc">Price: Low to High</option>
+                    <option value="price-desc">Price: High to Low</option>
+                    <option value="name-asc">Name: A to Z</option>
+                    <option value="name-desc">Name: Z to A</option>
+                </select>
+            </div>
+            <div class="categories-grid" style="grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));">
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/hA2-jose cuervo gold.jpg" alt="Jose Cuervo Gold" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Jose Cuervo Gold ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Jose Cuervo Gold</h3>
+                        <p>tequila gold     | 38%</p>
+                        <p class="cart-item-price mb-4">KES 3,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Jose Cuervo Gold" data-price="3999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/Fov-jose cuervo silver.jpg" alt="Jose Cuervo Silver" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Jose Cuervo Silver ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Jose Cuervo Silver</h3>
+                        <p>tequila silver     | 38%</p>
+                        <p class="cart-item-price mb-4">KES 3,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Jose Cuervo Silver" data-price="3499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/olmeca-gold.jpeg" alt="Olmeca Gold" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Olmeca Gold ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Olmeca Gold</h3>
+                        <p>tequila gold     | 38%</p>
+                        <p class="cart-item-price mb-4">KES 3,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Olmeca Gold" data-price="3999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/olmeca-blanco-.jpeg" alt="Olmeca Blanco" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Olmeca Blanco ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Olmeca Blanco</h3>
+                        <p>tequila silver     | 38%</p>
+                        <p class="cart-item-price mb-4">KES 3,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Olmeca Blanco" data-price="3999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/B1X-olmeca fusion.jpg" alt="Olmeca Fusion" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Olmeca Fusion ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Olmeca Fusion</h3>
+                        <p>tequila flavoured     | 20%</p>
+                        <p class="cart-item-price mb-4">KES 3,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Olmeca Fusion" data-price="3999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/sierra-gold.jpeg" alt="Sierra Gold" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Sierra Gold ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Sierra Gold</h3>
+                        <p>tequila gold     | 38%</p>
+                        <p class="cart-item-price mb-4">KES 3,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Sierra Gold" data-price="3999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/sierra-silver.jpeg" alt="Sierra Silver" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Sierra Silver ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Sierra Silver</h3>
+                        <p>tequila silver     | 38%</p>
+                        <p class="cart-item-price mb-4">KES 3,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Sierra Silver" data-price="3999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/camino-gold.jpeg" alt="Camino Gold" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Camino Gold ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Camino Gold</h3>
+                        <p>tequila gold     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 3,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Camino Gold" data-price="3999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/camino-clear.jpeg" alt="Camino Silver" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Camino Silver ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Camino Silver</h3>
+                        <p>tequila silver     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 3,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Camino Silver" data-price="3999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/patron-silver.jpeg" alt="Patron Silver" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Patron Silver ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Patron Silver</h3>
+                        <p>tequila silver     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 8,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Patron Silver" data-price="8999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/patron-anejo.jpeg" alt="Patron Anejo" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Patron Anejo ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Patron Anejo</h3>
+                        <p>tequila anejo     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 9,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Patron Anejo" data-price="9999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/patron-reposado.jpeg" alt="Patron Reposado" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Patron Reposado ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Patron Reposado</h3>
+                        <p>tequila reposado     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 9,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Patron Reposado" data-price="9999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/O2B-don julio anejo.jpg" alt="Don Julio Anejo" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Don Julio Anejo ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Don Julio Anejo</h3>
+                        <p>tequila anejo     | 38%</p>
+                        <p class="cart-item-price mb-4">KES 10,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Don Julio Anejo" data-price="10999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/don-julio-blanco.jpeg" alt="Don Julio Blanco" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Don Julio Blanco ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Don Julio Blanco</h3>
+                        <p>tequila silver     | 38%</p>
+                        <p class="cart-item-price mb-4">KES 9,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Don Julio Blanco" data-price="9499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/don-julio-reposado.jpeg" alt="Don Julio Reposado" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Don Julio Reposado ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Don Julio Reposado</h3>
+                        <p>tequila reposado     | 38%</p>
+                        <p class="cart-item-price mb-4">KES 12,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Don Julio Reposado" data-price="12999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/tequila-sauza.jpeg" alt="Tequila Sauza Gold" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Tequila Sauza Gold ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Tequila Sauza Gold</h3>
+                        <p>tequila gold     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 4,000</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Tequila Sauza Gold" data-price="4000">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/ponchos-blanco.jpeg" alt="Ponchos Blanco" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Ponchos Blanco ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Ponchos Blanco</h3>
+                        <p>tequila silver     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 4,000</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Ponchos Blanco" data-price="4000">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/ponchos-caramel-infusion-(Liqueur).jpeg" alt="Ponchos Caramel Infu..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Ponchos Caramel Infu... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Ponchos Caramel Infu...</h3>
+                        <p>tequila flavoured     | 35%</p>
+                        <p class="cart-item-price mb-4">KES 4,000</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Ponchos Caramel Infu..." data-price="4000">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/ponchos-chilli-choc-(Liqueur).jpeg" alt="Ponchos Chilli Choc ..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Ponchos Chilli Choc ... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Ponchos Chilli Choc ...</h3>
+                        <p>tequila flavoured     | 35%</p>
+                        <p class="cart-item-price mb-4">KES 4,000</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Ponchos Chilli Choc ..." data-price="4000">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/don-julio-1942.jpeg" alt="Don Julio 1942" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Don Julio 1942 ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Don Julio 1942</h3>
+                        <p>tequila anejo     | 38%</p>
+                        <p class="cart-item-price mb-4">KES 49,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Don Julio 1942" data-price="49999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/1800-anejo--tequila.jpeg" alt="Tequila 1800 Anejo" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Tequila 1800 Anejo ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Tequila 1800 Anejo</h3>
+                        <p>tequila anejo     | 38%</p>
+                        <p class="cart-item-price mb-4">KES 6,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Tequila 1800 Anejo" data-price="6999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/1800-reposado-tequila.jpeg" alt="Tequila 1800 Reposad..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Tequila 1800 Reposad... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Tequila 1800 Reposad...</h3>
+                        <p>tequila reposado     | 38%</p>
+                        <p class="cart-item-price mb-4">KES 6,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Tequila 1800 Reposad..." data-price="6999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/sierra-antiguo-anejo-tequila.jpeg" alt="Sierra Antiguo Anejo..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Sierra Antiguo Anejo... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Sierra Antiguo Anejo...</h3>
+                        <p>tequila anejo     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 3,995</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Sierra Antiguo Anejo..." data-price="3995">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/sauza-tequila-silver.jpeg" alt="Sauza Tequila Silver" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Sauza Tequila Silver ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Sauza Tequila Silver</h3>
+                        <p>tequila silver     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 4,000</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Sauza Tequila Silver" data-price="4000">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/patron-roca-silver.jpeg" alt="Patron Roca Silver" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Patron Roca Silver ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Patron Roca Silver</h3>
+                        <p>tequila silver     | 45%</p>
+                        <p class="cart-item-price mb-4">KES 11,000</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Patron Roca Silver" data-price="11000">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/patron-roca-reposado.jpeg" alt="Patron Roca Reposado" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Patron Roca Reposado ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Patron Roca Reposado</h3>
+                        <p>tequila reposado     | 45%</p>
+                        <p class="cart-item-price mb-4">KES 9,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Patron Roca Reposado" data-price="9999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/olmeca-tezon-blanco.jpeg" alt="Olmeca Tezon Blanco" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Olmeca Tezon Blanco ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Olmeca Tezon Blanco</h3>
+                        <p>tequila silver     | 38%</p>
+                        <p class="cart-item-price mb-4">KES 9,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Olmeca Tezon Blanco" data-price="9499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/tequila-1800-silver.jpeg" alt="Tequila 1800 Silver" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Tequila 1800 Silver ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Tequila 1800 Silver</h3>
+                        <p>tequila silver     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 6,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Tequila 1800 Silver" data-price="6999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/Kah-Bianco.jpeg" alt="Kah Bianco" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Kah Bianco ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Kah Bianco</h3>
+                        <p>tequila silver     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 9,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Kah Bianco" data-price="9999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/Kah-Anejo.jpeg" alt="Kah Anejo" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Kah Anejo ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Kah Anejo</h3>
+                        <p>tequila anejo     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 9,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Kah Anejo" data-price="9999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/Kah-Reposado.jpeg" alt="Kah Reposado" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Kah Reposado ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Kah Reposado</h3>
+                        <p>tequila reposado     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 9,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Kah Reposado" data-price="9999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/La-Tilica-Reposado.jpeg" alt="La Tilica Reposado" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: La Tilica Reposado ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>La Tilica Reposado</h3>
+                        <p>tequila reposado     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 6,299</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="La Tilica Reposado" data-price="6299">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/La-Tilica-Anejo.jpeg" alt="La Tilica Anejo" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: La Tilica Anejo ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>La Tilica Anejo</h3>
+                        <p>tequila anejo     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 7,199</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="La Tilica Anejo" data-price="7199">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/Olmeca-Dark-Chocolate.jpeg" alt="Olmeca Dark Chocolat..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Olmeca Dark Chocolat... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Olmeca Dark Chocolat...</h3>
+                        <p>tequila flavoured     | 20%</p>
+                        <p class="cart-item-price mb-4">KES 3,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Olmeca Dark Chocolat..." data-price="3999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/herradura-reposado.jpeg" alt="Herradura Reposado" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Herradura Reposado ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Herradura Reposado</h3>
+                        <p>tequila reposado     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 9,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Herradura Reposado" data-price="9999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/tijuana-sweet-heat.jpeg" alt="Tijuana Sweet Heat" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Tijuana Sweet Heat ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Tijuana Sweet Heat</h3>
+                        <p>tequila gold     | 35%</p>
+                        <p class="cart-item-price mb-4">KES 3,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Tijuana Sweet Heat" data-price="3499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/atec-tequila.jpeg" alt="Aztec Tequila" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Aztec Tequila ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Aztec Tequila</h3>
+                        <p>tequila silver     | 38%</p>
+                        <p class="cart-item-price mb-4">KES 3,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Aztec Tequila" data-price="3999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/t1-reposado-.jpeg" alt="T1 Reposado" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: T1 Reposado ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>T1 Reposado</h3>
+                        <p>tequila reposado     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 6,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="T1 Reposado" data-price="6999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/t1-tequila-blanco.jpeg" alt="T1 Tequila Blanco" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: T1 Tequila Blanco ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>T1 Tequila Blanco</h3>
+                        <p>tequila silver     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 6,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="T1 Tequila Blanco" data-price="6999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/jimador-reposado.jpeg" alt="El Jimador Reposado" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: El Jimador Reposado ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>El Jimador Reposado</h3>
+                        <p>tequila reposado     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 4,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="El Jimador Reposado" data-price="4999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/el-charro-gold.jpeg" alt="El Charro Gold" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: El Charro Gold ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>El Charro Gold</h3>
+                        <p>tequila gold     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 2,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="El Charro Gold" data-price="2499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/el-charro-silver.jpeg" alt="El Charro Silver" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: El Charro Silver ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>El Charro Silver</h3>
+                        <p>tequila silver     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 2,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="El Charro Silver" data-price="2499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/corralejo-tequila-anejo.jpeg" alt="Corralejo Tequila An..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Corralejo Tequila An... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Corralejo Tequila An...</h3>
+                        <p>tequila anejo     | 38%</p>
+                        <p class="cart-item-price mb-4">KES 7,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Corralejo Tequila An..." data-price="7999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/milagro-silver.jpeg" alt="Milagro Silver" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Milagro Silver ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Milagro Silver</h3>
+                        <p>tequila silver     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 6,000</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Milagro Silver" data-price="6000">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/milagro-anejo.jpeg" alt="Milagro Anejo" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Milagro Anejo ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Milagro Anejo</h3>
+                        <p>tequila anejo     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 6,000</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Milagro Anejo" data-price="6000">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/corralejo-tequila-blanco.jpeg" alt="Corralejo Tequila Bl..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Corralejo Tequila Bl... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Corralejo Tequila Bl...</h3>
+                        <p>tequila silver     | 38%</p>
+                        <p class="cart-item-price mb-4">KES 4,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Corralejo Tequila Bl..." data-price="4999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/corralejo-tequila-reposado.jpeg" alt="Corralejo Tequila Re..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Corralejo Tequila Re... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Corralejo Tequila Re...</h3>
+                        <p>tequila reposado     | 38%</p>
+                        <p class="cart-item-price mb-4">KES 7,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Corralejo Tequila Re..." data-price="7999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/w86-jose cuervo platino reserva de la familia.jpg" alt="Jose Cuervo Reserva ..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Jose Cuervo Reserva ... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Jose Cuervo Reserva ...</h3>
+                        <p>tequila silver     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 14,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Jose Cuervo Reserva ..." data-price="14999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/9Jq-espolon reposado.jpg" alt="Espolon Tequila Repo..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Espolon Tequila Repo... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Espolon Tequila Repo...</h3>
+                        <p>tequila reposado     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 6,500</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Espolon Tequila Repo..." data-price="6500">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/Bol-espolon tequila blanco.jpg" alt="Espolon Tequila Blan..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Espolon Tequila Blan... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Espolon Tequila Blan...</h3>
+                        <p>tequila silver     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 7,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Espolon Tequila Blan..." data-price="7499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/S6q-olmeca anejo extra aged.jpg" alt="Olmeca Anejo Extra A..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Olmeca Anejo Extra A... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Olmeca Anejo Extra A...</h3>
+                        <p>tequila anejo     | 38%</p>
+                        <p class="cart-item-price mb-4">KES 4,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Olmeca Anejo Extra A..." data-price="4999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/YBD-agavita silver.jpg" alt="Agavita Platinum Bla..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Agavita Platinum Bla... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Agavita Platinum Bla...</h3>
+                        <p>tequila silver     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 9,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Agavita Platinum Bla..." data-price="9499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/BAe-agavita anejo.jpg" alt="Agavita Platinum Ane..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Agavita Platinum Ane... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Agavita Platinum Ane...</h3>
+                        <p>tequila anejo     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 9,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Agavita Platinum Ane..." data-price="9499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/id0-teremana blanco.jpg" alt="Teremana Blanco" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Teremana Blanco ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Teremana Blanco</h3>
+                        <p>tequila silver     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 14,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Teremana Blanco" data-price="14999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/9Yk-teremana reposado.jpg" alt="Teremana Reposado" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Teremana Reposado ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Teremana Reposado</h3>
+                        <p>tequila reposado     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 14,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Teremana Reposado" data-price="14999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/Jz1-curado blanco cupreata.jpg" alt="Curado Blanco Cuprea..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Curado Blanco Cuprea... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Curado Blanco Cuprea...</h3>
+                        <p>tequila silver     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 8,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Curado Blanco Cuprea..." data-price="8999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/f4E-curado blanco espadin.jpg" alt="Curado Blanco Espadi..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Curado Blanco Espadi... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Curado Blanco Espadi...</h3>
+                        <p>tequila silver     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 8,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Curado Blanco Espadi..." data-price="8999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/mAb-curado blanco cocido.jpg" alt="Curado Blanco Cocido" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Curado Blanco Cocido ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Curado Blanco Cocido</h3>
+                        <p>tequila silver     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 8,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Curado Blanco Cocido" data-price="8999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/LDK-clase azul reposado.jpg" alt="Clase Azul Reposado ..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Clase Azul Reposado ... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Clase Azul Reposado ...</h3>
+                        <p>tequila reposado     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 59,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Clase Azul Reposado ..." data-price="59999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/Yb3-la piedrecita tequila gold.jpg" alt="La Piedrecita Gold T..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: La Piedrecita Gold T... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>La Piedrecita Gold T...</h3>
+                        <p>tequila gold     | 38%</p>
+                        <p class="cart-item-price mb-4">KES 3,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="La Piedrecita Gold T..." data-price="3499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/2pE-casamigos anejo.jpg" alt="Casamigos Anejo" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Casamigos Anejo ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Casamigos Anejo</h3>
+                        <p>tequila anejo     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 24,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Casamigos Anejo" data-price="24999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/3As-casamigos reposado.jpg" alt="Casamigos Reposado" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Casamigos Reposado ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Casamigos Reposado</h3>
+                        <p>tequila reposado     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 24,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Casamigos Reposado" data-price="24999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/NLa-tequila 1800 coconut.jpg" alt="Tequila 1800 Coconut" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Tequila 1800 Coconut ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Tequila 1800 Coconut</h3>
+                        <p>tequila flavoured     | 35%</p>
+                        <p class="cart-item-price mb-4">KES 7,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Tequila 1800 Coconut" data-price="7999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/Tel-gusano rojo mezcal.jpg" alt="Gusano Rojo Mezcal" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Gusano Rojo Mezcal ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Gusano Rojo Mezcal</h3>
+                        <p>mezcal     | 38%</p>
+                        <p class="cart-item-price mb-4">KES 9,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Gusano Rojo Mezcal" data-price="9999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/UqX-herradura anejo.jpg" alt="Herradura Anejo" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Herradura Anejo ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Herradura Anejo</h3>
+                        <p>tequila anejo     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 11,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Herradura Anejo" data-price="11999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/xES-herradura plata.jpg" alt="Herradura Plata" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Herradura Plata ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Herradura Plata</h3>
+                        <p>tequila silver     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 9,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Herradura Plata" data-price="9999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/O4o-sierra margarita.jpg" alt="Sierra Margarita" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Sierra Margarita ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Sierra Margarita</h3>
+                        <p>tequila flavoured     | 4.9%</p>
+                        <p class="cart-item-price mb-4">KES 3,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Sierra Margarita" data-price="3499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/fU7-el jimador anejo.jpg" alt="El Jimador Anejo" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: El Jimador Anejo ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>El Jimador Anejo</h3>
+                        <p>tequila anejo     | 38%</p>
+                        <p class="cart-item-price mb-4">KES 5,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="El Jimador Anejo" data-price="5499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/ui0-margaritaville calypso coconut.jpg" alt="Margaritaville Calyp..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Margaritaville Calyp... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Margaritaville Calyp...</h3>
+                        <p>tequila flavoured     | 25%</p>
+                        <p class="cart-item-price mb-4">KES 3,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Margaritaville Calyp..." data-price="3499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/0Td-margaritaville island lime.jpg" alt="Margaritaville Islan..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Margaritaville Islan... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Margaritaville Islan...</h3>
+                        <p>tequila flavoured     | 25%</p>
+                        <p class="cart-item-price mb-4">KES 3,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Margaritaville Islan..." data-price="3499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/M6e-margaritaville last mango.jpg" alt="Margaritaville Last ..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Margaritaville Last ... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Margaritaville Last ...</h3>
+                        <p>tequila flavoured     | 25%</p>
+                        <p class="cart-item-price mb-4">KES 3,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Margaritaville Last ..." data-price="3499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/RkT-margaritaville paradise passion fruit tequila.jpg" alt="Margaritaville Parad..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Margaritaville Parad... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Margaritaville Parad...</h3>
+                        <p>tequila flavoured     | 25%</p>
+                        <p class="cart-item-price mb-4">KES 3,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Margaritaville Parad..." data-price="3499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/kP5-t1 ultra fino.jpg" alt="T1 Ultra Fino Tequil..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: T1 Ultra Fino Tequil... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>T1 Ultra Fino Tequil...</h3>
+                        <p>tequila silver     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 5,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="T1 Ultra Fino Tequil..." data-price="5999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/PBB-don julio reposado double cask lagavulin.jpg" alt="Don Julio Reposado D..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Don Julio Reposado D... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Don Julio Reposado D...</h3>
+                        <p>tequila reposado     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 43,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Don Julio Reposado D..." data-price="43999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/gIQ-clase azul plata.jpg" alt="Clase Azul Plata Teq..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Clase Azul Plata Teq... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Clase Azul Plata Teq...</h3>
+                        <p>tequila silver     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 39,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Clase Azul Plata Teq..." data-price="39999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/0XM-patron xo cafe dark cocoa.jpg" alt="Patron Xo Cafe Dark ..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Patron Xo Cafe Dark ... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Patron Xo Cafe Dark ...</h3>
+                        <p>tequila flavoured     | 30%</p>
+                        <p class="cart-item-price mb-4">KES 5,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Patron Xo Cafe Dark ..." data-price="5499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/gU9-patron citronge orange liqueur.jpg" alt="Patron Citronge Oran..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Patron Citronge Oran... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Patron Citronge Oran...</h3>
+                        <p>tequila flavoured     | 35%</p>
+                        <p class="cart-item-price mb-4">KES 5,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Patron Citronge Oran..." data-price="5999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/sMV-patron citronge mango liqueur.jpg" alt="Patron Citronge Mang..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Patron Citronge Mang... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Patron Citronge Mang...</h3>
+                        <p>tequila flavoured     | 35%</p>
+                        <p class="cart-item-price mb-4">KES 5,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Patron Citronge Mang..." data-price="5999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/F5d-el jimador blanco.jpg" alt="El Jimador Blanco" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: El Jimador Blanco ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>El Jimador Blanco</h3>
+                        <p>tequila silver     | 38%</p>
+                        <p class="cart-item-price mb-4">KES 3,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="El Jimador Blanco" data-price="3499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/j4e-casino azul anejo.jpg" alt="Casino Azul Anejo" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Casino Azul Anejo ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Casino Azul Anejo</h3>
+                        <p>tequila anejo     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 19,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Casino Azul Anejo" data-price="19999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/NpR-casino azul extra ultra premium.jpg" alt="Casino Azul Tequila ..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Casino Azul Tequila ... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Casino Azul Tequila ...</h3>
+                        <p>tequila anejo     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 19,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Casino Azul Tequila ..." data-price="19999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/Si9-casino azul silver.jpg" alt="Casino Azul Silver" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Casino Azul Silver ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Casino Azul Silver</h3>
+                        <p>tequila silver     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 19,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Casino Azul Silver" data-price="19999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/j1l-cazadores reposado.jpg" alt="Cazadores Reposado" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Cazadores Reposado ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Cazadores Reposado</h3>
+                        <p>tequila reposado     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 5,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Cazadores Reposado" data-price="5999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/kbP-casamingos mezcal.jpg" alt="Casamigos Mezcal" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Casamigos Mezcal ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Casamigos Mezcal</h3>
+                        <p>mezcal     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 24,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Casamigos Mezcal" data-price="24999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/jTv-olmeca extra aged.jpg" alt="Olmeca Extra Aged" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Olmeca Extra Aged ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Olmeca Extra Aged</h3>
+                        <p>tequila gold     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 4,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Olmeca Extra Aged" data-price="4999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/Abi-monte alban mezcal.jpg" alt="Monte Alban Mezcal" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Monte Alban Mezcal ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Monte Alban Mezcal</h3>
+                        <p>mezcal     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 9,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Monte Alban Mezcal" data-price="9999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/snr-cenote tequila blanco.jpg" alt="Cenote Tequila Blanc..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Cenote Tequila Blanc... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Cenote Tequila Blanc...</h3>
+                        <p>tequila silver     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 4,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Cenote Tequila Blanc..." data-price="4499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/3j3-pepe lopez gold.jpg" alt="Pepe Lopez Gold" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Pepe Lopez Gold ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Pepe Lopez Gold</h3>
+                        <p>tequila gold     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 3,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Pepe Lopez Gold" data-price="3999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/9Oj-el mayor reposado.jpg" alt="El Mayor Reposado" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: El Mayor Reposado ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>El Mayor Reposado</h3>
+                        <p>tequila reposado     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 9,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="El Mayor Reposado" data-price="9999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/aFy-el mayor blanco.jpg" alt="El Mayor Blanco" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: El Mayor Blanco ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>El Mayor Blanco</h3>
+                        <p>tequila silver     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 9,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="El Mayor Blanco" data-price="9499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/gQg-jose cuervo reserva dela familia extra anejo.jpg" alt="Jose Ceurvo Reserva ..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Jose Ceurvo Reserva ... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Jose Ceurvo Reserva ...</h3>
+                        <p>tequila anejo     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 19,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Jose Ceurvo Reserva ..." data-price="19999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/p3o-leonista reposado black.jpg" alt="Leonista Reposado Bl..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Leonista Reposado Bl... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Leonista Reposado Bl...</h3>
+                        <p>tequila reposado     | 43%</p>
+                        <p class="cart-item-price mb-4">KES 7,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Leonista Reposado Bl..." data-price="7999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/Gxx-leonista honey reposado.jpg" alt="Leonista Honey Repos..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Leonista Honey Repos... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Leonista Honey Repos...</h3>
+                        <p>tequila reposado     | 43%</p>
+                        <p class="cart-item-price mb-4">KES 7,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Leonista Honey Repos..." data-price="7999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/owr-leonista blanco.jpg" alt="Leonista Blanco" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Leonista Blanco ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Leonista Blanco</h3>
+                        <p>tequila silver     | 43%</p>
+                        <p class="cart-item-price mb-4">KES 7,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Leonista Blanco" data-price="7999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/DK2-88 anejo ultra premium.jpg" alt="88 Anejo Ultra Premi..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: 88 Anejo Ultra Premi... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>88 Anejo Ultra Premi...</h3>
+                        <p>tequila anejo     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 19,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="88 Anejo Ultra Premi..." data-price="19999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/1de-88 blanco ultra premium.jpg" alt="88 Blanco Ultra Prem..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: 88 Blanco Ultra Prem... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>88 Blanco Ultra Prem...</h3>
+                        <p>tequila silver     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 19,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="88 Blanco Ultra Prem..." data-price="19999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/lsQ-cenote reposado.jpg" alt="Cenote Reposado" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Cenote Reposado ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Cenote Reposado</h3>
+                        <p>tequila reposado     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 8,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Cenote Reposado" data-price="8999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/RSX-clase azul gold.jpg" alt="Clase Azul Gold Tequ..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Clase Azul Gold Tequ... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Clase Azul Gold Tequ...</h3>
+                        <p>tequila gold     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 119,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Clase Azul Gold Tequ..." data-price="119999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/yvM-gran patron burdeos.jpg" alt="Gran Patron Burdeos" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Gran Patron Burdeos ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Gran Patron Burdeos</h3>
+                        <p>tequila gold     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 64,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Gran Patron Burdeos" data-price="64999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/9qr-teremana anejo.jpg" alt="Teremana Anejo" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Teremana Anejo ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Teremana Anejo</h3>
+                        <p>tequila anejo     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 19,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Teremana Anejo" data-price="19999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/Dwn-casamigos blanco .jpg" alt="Casamigos Blanco" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Casamigos Blanco ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Casamigos Blanco</h3>
+                        <p>tequila silver     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 24,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Casamigos Blanco" data-price="24999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/S6q-Convite Esencial Espadin Mezcal 700ml.jpg" alt="Convite Esencial Esp..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Convite Esencial Esp... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Convite Esencial Esp...</h3>
+                        <p>mezcal     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 10,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Convite Esencial Esp..." data-price="10999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/eQv-Mezcal Convite 5 Wild Agave Blend Artesanal 700ml.jpg" alt="Mezcal Convite 5 Wil..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Mezcal Convite 5 Wil... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Mezcal Convite 5 Wil...</h3>
+                        <p>mezcal     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 19,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Mezcal Convite 5 Wil..." data-price="19999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/b9H-88 REPOSADO TEQUILA.jpg" alt="88 Reposado Ultra Pr..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: 88 Reposado Ultra Pr... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>88 Reposado Ultra Pr...</h3>
+                        <p>tequila reposado     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 19,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="88 Reposado Ultra Pr..." data-price="19999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/BX6-CODIGO 1530 ANEJO.jpg" alt="Codigo 1530 Extra An..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Codigo 1530 Extra An... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Codigo 1530 Extra An...</h3>
+                        <p>tequila anejo     | 38%</p>
+                        <p class="cart-item-price mb-4">KES 29,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Codigo 1530 Extra An..." data-price="29999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/yhN-CODIGO 1530 BARREL STRENGRH ANEJO.jpg" alt="Codigo 1530 Barrel S..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Codigo 1530 Barrel S... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Codigo 1530 Barrel S...</h3>
+                        <p>tequila anejo     | 44%</p>
+                        <p class="cart-item-price mb-4">KES 34,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Codigo 1530 Barrel S..." data-price="34999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/l8I-KICK THE RULES-TEQ CHOCOLATE.jpg" alt="Kick The Rules Choco..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Kick The Rules Choco... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Kick The Rules Choco...</h3>
+                        <p>tequila flavoured     | 15%</p>
+                        <p class="cart-item-price mb-4">KES 3,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Kick The Rules Choco..." data-price="3999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/iGG-KICK THE RULES-TEQ STRAWBERRY.jpg" alt="Kick The Rules Straw..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Kick The Rules Straw... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Kick The Rules Straw...</h3>
+                        <p>tequila flavoured     | 15%</p>
+                        <p class="cart-item-price mb-4">KES 3,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Kick The Rules Straw..." data-price="3999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/Qbk-tequila 818 blanco.jpg" alt="Tequila 818 Blanco" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Tequila 818 Blanco ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Tequila 818 Blanco</h3>
+                        <p>tequila silver     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 9,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Tequila 818 Blanco" data-price="9999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/Uar-tequila 818 anejo.jpg" alt="Tequila 818 Anejo" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Tequila 818 Anejo ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Tequila 818 Anejo</h3>
+                        <p>tequila silver     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 12,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Tequila 818 Anejo" data-price="12499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/2wk-vila lobos los hombres tequila.jpg" alt="Villa Lobos Los Homb..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Villa Lobos Los Homb... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Villa Lobos Los Homb...</h3>
+                        <p>tequila gold     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 44,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Villa Lobos Los Homb..." data-price="44999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/Yec-gran patron platinum.jpg" alt="Gran Patron Platinum" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Gran Patron Platinum ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Gran Patron Platinum</h3>
+                        <p>tequila silver     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 39,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Gran Patron Platinum" data-price="39999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/LYP-Casa cuervo 1800 Blanco .jpg" alt="Casa Curvo 1800 Blan..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Casa Curvo 1800 Blan... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Casa Curvo 1800 Blan...</h3>
+                        <p>tequila silver     | 38%</p>
+                        <p class="cart-item-price mb-4">KES 6,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Casa Curvo 1800 Blan..." data-price="6499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/moS-Corralejo 1821 Extra Anejo.jpg" alt="Corralejo 1821 Extra..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Corralejo 1821 Extra... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Corralejo 1821 Extra...</h3>
+                        <p>tequila anejo     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 24,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Corralejo 1821 Extra..." data-price="24999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/iDg-don julio 70 anejo.jpg" alt="Don Julio 70 Anejo" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Don Julio 70 Anejo ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Don Julio 70 Anejo</h3>
+                        <p>tequila silver     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 34,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Don Julio 70 Anejo" data-price="34999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/0Sn-agavita gold.jpg" alt="Agavita Gold" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Agavita Gold ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Agavita Gold</h3>
+                        <p>tequila gold     | 38%</p>
+                        <p class="cart-item-price mb-4">KES 6,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Agavita Gold" data-price="6999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/bFX-agavita blanco.jpg" alt="Agavita Blanco" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Agavita Blanco ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Agavita Blanco</h3>
+                        <p>tequila silver     | 38%</p>
+                        <p class="cart-item-price mb-4">KES 6,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Agavita Blanco" data-price="6999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/k02-agavita platinum reposado.jpg" alt="Agavita Platinum Rep..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Agavita Platinum Rep... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Agavita Platinum Rep...</h3>
+                        <p>tequila reposado     | 38%</p>
+                        <p class="cart-item-price mb-4">KES 8,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Agavita Platinum Rep..." data-price="8999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/cm6-los cabos silver.jpg" alt="Los Cabos Silver" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Los Cabos Silver ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Los Cabos Silver</h3>
+                        <p>tequila silver     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 2,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Los Cabos Silver" data-price="2999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/yQt-los cabos gold.jpg" alt="Los Cabos Gold" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Los Cabos Gold ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Los Cabos Gold</h3>
+                        <p>tequila gold     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 2,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Los Cabos Gold" data-price="2999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/mYg-kick the rules mango.jpg" alt="Kick The Rules Mango..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Kick The Rules Mango... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Kick The Rules Mango...</h3>
+                        <p>tequila flavoured     | 15%</p>
+                        <p class="cart-item-price mb-4">KES 3,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Kick The Rules Mango..." data-price="3999">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo" style="margin-bottom: 2rem;">
+                    <span class="logo-text">KUNJI</span><span class="logo-accent">.LIQUORS</span>
+                </div>
+            </div>
+            <div class="footer-bottom" style="padding-top: 0; border-top: none;">
+                &copy; <span id="current-year"></span> Kunji Liquors. All rights reserved. <br>
+                <small>Drink responsibly. 18+ only.</small>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+    </script>
+    <!-- Cart Drawer -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button class="close-cart-btn" id="close-cart-btn"><i data-lucide="x"></i></button>
+        </div>
+        <div class="cart-items" id="cart-items-container">
+            <!-- Items will be injected here -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total-row">
+                <span>Total:</span>
+                <span id="cart-total-price">KES 0</span>
+            </div>
+            <button class="btn btn-primary full-width" id="checkout-btn">Checkout via WhatsApp</button>
+        </div>
+    </div>
+</body>
+</html>
+
+

@@ -1,0 +1,1873 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kunji Liquors - Available Vodka">
+    <title>Available Vodka | Kunji Liquors</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,800;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+</head>
+<body class="items-bg">
+    
+    <!-- Navigation -->
+        <nav class="navbar scrolled" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-text">KUNJI</span><span class="logo-accent">.LIQUORS</span>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#categories">Categories</a></li>
+                <li><a href="index.html#delivery">Delivery</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+            
+            <a href="index.html#contact" class="btn btn-outline">Order Now</a>
+            
+            <div class="nav-actions">
+                <button class="cart-btn" id="open-cart-btn" aria-label="Open Cart">
+                    <i data-lucide="shopping-cart"></i>
+                    <span class="cart-badge" id="cart-badge">0</span>
+                </button>
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+                    <i data-lucide="sun" class="sun-icon"></i>
+                    <i data-lucide="moon" class="moon-icon"></i>
+                </button>
+                <!-- Mobile Menu Toggle -->
+                <button class="mobile-menu-btn" aria-label="Toggle Menu">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div class="mobile-menu">
+            <ul>
+                <li><a href="index.html#home" class="mobile-link">Home</a></li>
+                <li><a href="index.html#categories" class="mobile-link">Categories</a></li>
+                <li><a href="index.html#delivery" class="mobile-link">Delivery</a></li>
+                <li><a href="index.html#contact" class="mobile-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <h1 class="brand-heading text-accent">Available Vodka</h1>
+            <p class="brand-subtext" style="margin-bottom: 0;">Our curated selection of premium vodkas.</p>
+            <a href="index.html" class="card-link mt-4" style="display:inline-flex;"><i data-lucide="arrow-left"></i> Back to Home</a>
+        </div>
+    </header>
+
+    <!-- Products Grid -->
+    <section class="section-padding">
+        <div class="container">
+                        <div class="sort-container">
+                <label for="sort-select">Sort By:</label>
+                <select id="sort-select" class="sort-select">
+                    <option value="default">Default</option>
+                    <option value="price-asc">Price: Low to High</option>
+                    <option value="price-desc">Price: High to Low</option>
+                    <option value="name-asc">Name: A to Z</option>
+                    <option value="name-desc">Name: Z to A</option>
+                </select>
+            </div>
+            <div class="categories-grid" style="grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));">
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/absoiut-vodka.jpeg" alt="Absolut Vodka" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Absolut Vodka ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Absolut Vodka</h3>
+                        <p>plain vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 2,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Absolut Vodka" data-price="2999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/pnq-smirnoff vodka no 21.jpg" alt="Smirnoff Vodka Red" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Smirnoff Vodka Red ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Smirnoff Vodka Red</h3>
+                        <p>plain vodka     | 37.5%</p>
+                        <p class="cart-item-price mb-4">KES 2,199</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Smirnoff Vodka Red" data-price="2199">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/absolut-watkins.jpeg" alt="Absolut Watkins" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Absolut Watkins ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Absolut Watkins</h3>
+                        <p>flavoured vodka     | 37%</p>
+                        <p class="cart-item-price mb-4">KES 2,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Absolut Watkins" data-price="2999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/absolut-vanila.jpeg" alt="Absolut Vanila" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Absolut Vanila ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Absolut Vanila</h3>
+                        <p>flavoured vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 2,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Absolut Vanila" data-price="2999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/flirt-vodka-green-apple.jpeg" alt="Flirt Vodka Green Ap..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Flirt Vodka Green Ap... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Flirt Vodka Green Ap...</h3>
+                        <p>flavoured vodka     | 37%</p>
+                        <p class="cart-item-price mb-4">KES 1,400</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Flirt Vodka Green Ap..." data-price="1400">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/absolut-elyx.jpeg" alt="Absolut Elyx" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Absolut Elyx ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Absolut Elyx</h3>
+                        <p>plain vodka     | 42%</p>
+                        <p class="cart-item-price mb-4">KES 7,500</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Absolut Elyx" data-price="7500">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/flirt-vodka.jpeg" alt="Flirt Vodka" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Flirt Vodka ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Flirt Vodka</h3>
+                        <p>plain vodka     | 37%</p>
+                        <p class="cart-item-price mb-4">KES 1,400</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Flirt Vodka" data-price="1400">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/smirnoff-vanilla.jpeg" alt="Smirnoff Vanilla" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Smirnoff Vanilla ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Smirnoff Vanilla</h3>
+                        <p>flavoured vodka     | 37%</p>
+                        <p class="cart-item-price mb-4">KES 2,200</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Smirnoff Vanilla" data-price="2200">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/smirnoff-orange.jpeg" alt="Smirnoff Orange" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Smirnoff Orange ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Smirnoff Orange</h3>
+                        <p>flavoured vodka     | 37%</p>
+                        <p class="cart-item-price mb-4">KES 2,200</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Smirnoff Orange" data-price="2200">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/smirnoff-gold.jpeg" alt="Smirnoff Gold" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Smirnoff Gold ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Smirnoff Gold</h3>
+                        <p>flavoured vodka     | 37%</p>
+                        <p class="cart-item-price mb-4">KES 2,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Smirnoff Gold" data-price="2499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/smirnoff-espresso.jpeg" alt="Smirnoff Espresso" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Smirnoff Espresso ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Smirnoff Espresso</h3>
+                        <p>flavoured vodka     | 37%</p>
+                        <p class="cart-item-price mb-4">KES 2,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Smirnoff Espresso" data-price="2499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/smirnoff-citrus.jpeg" alt="Smirnoff Citrus" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Smirnoff Citrus ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Smirnoff Citrus</h3>
+                        <p>flavoured vodka     | 37%</p>
+                        <p class="cart-item-price mb-4">KES 2,200</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Smirnoff Citrus" data-price="2200">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/smirnoff-blue.jpeg" alt="Smirnoff Blue" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Smirnoff Blue ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Smirnoff Blue</h3>
+                        <p>flavoured vodka     | 37%</p>
+                        <p class="cart-item-price mb-4">KES 2,200</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Smirnoff Blue" data-price="2200">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/smirnoff-raspberry.jpeg" alt="Smirnoff Raspberry" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Smirnoff Raspberry ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Smirnoff Raspberry</h3>
+                        <p>flavoured vodka     | 37%</p>
+                        <p class="cart-item-price mb-4">KES 2,200</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Smirnoff Raspberry" data-price="2200">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/smirnoff-black.jpeg" alt="Smirnoff Black" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Smirnoff Black ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Smirnoff Black</h3>
+                        <p>flavoured vodka     | 37%</p>
+                        <p class="cart-item-price mb-4">KES 3,500</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Smirnoff Black" data-price="3500">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/smirnoff-green-apple.jpeg" alt="Smirnoff Green Apple" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Smirnoff Green Apple ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Smirnoff Green Apple</h3>
+                        <p>flavoured vodka     | 37%</p>
+                        <p class="cart-item-price mb-4">KES 2,200</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Smirnoff Green Apple" data-price="2200">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/sky-raspberry.jpeg" alt="Skyy Raspberry" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Skyy Raspberry ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Skyy Raspberry</h3>
+                        <p>flavoured vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 2,799</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Skyy Raspberry" data-price="2799">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/sky-grape.jpeg" alt="Skyy Grape" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Skyy Grape ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Skyy Grape</h3>
+                        <p>flavoured vodka     | 35%</p>
+                        <p class="cart-item-price mb-4">KES 2,399</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Skyy Grape" data-price="2399">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/skyy-ginger.jpeg" alt="Skyy Ginger" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Skyy Ginger ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Skyy Ginger</h3>
+                        <p>flavoured vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 2,399</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Skyy Ginger" data-price="2399">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/skyy-dragon-fruit.jpeg" alt="Skyy Dragon Fruit" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Skyy Dragon Fruit ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Skyy Dragon Fruit</h3>
+                        <p>flavoured vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 2,399</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Skyy Dragon Fruit" data-price="2399">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/skyy-cherry.jpeg" alt="Skyy Cherry" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Skyy Cherry ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Skyy Cherry</h3>
+                        <p>flavoured vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 2,399</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Skyy Cherry" data-price="2399">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/skyy-vodka.jpeg" alt="Skyy Vodka" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Skyy Vodka ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Skyy Vodka</h3>
+                        <p>plain vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 2,399</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Skyy Vodka" data-price="2399">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/ketel-one-citroen.jpeg" alt="Ketel One Citroen" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Ketel One Citroen ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Ketel One Citroen</h3>
+                        <p>flavoured vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 3,000</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Ketel One Citroen" data-price="3000">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/ketel-one.jpeg" alt="Ketel One" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Ketel One ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Ketel One</h3>
+                        <p>plain vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 4,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Ketel One" data-price="4499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/skyy-passion.jpeg" alt="Skyy Passion" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Skyy Passion ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Skyy Passion</h3>
+                        <p>flavoured vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 2,799</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Skyy Passion" data-price="2799">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/skyy-coconut.jpeg" alt="Skyy Coconut" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Skyy Coconut ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Skyy Coconut</h3>
+                        <p>flavoured vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 2,399</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Skyy Coconut" data-price="2399">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/skyy-blood-orange-.jpeg" alt="Skyy Blood Orange" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Skyy Blood Orange ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Skyy Blood Orange</h3>
+                        <p>flavoured vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 2,399</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Skyy Blood Orange" data-price="2399">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/grey-goose.jpeg" alt="Grey Goose" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Grey Goose ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Grey Goose</h3>
+                        <p>plain vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 6,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Grey Goose" data-price="6499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/flirt-vodka-orange.jpeg" alt="Flirt Vodka Orange" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Flirt Vodka Orange ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Flirt Vodka Orange</h3>
+                        <p>flavoured vodka     | 37%</p>
+                        <p class="cart-item-price mb-4">KES 1,400</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Flirt Vodka Orange" data-price="1400">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/ciroc-red-berry-.jpeg" alt="Ciroc Red Berry" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Ciroc Red Berry ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Ciroc Red Berry</h3>
+                        <p>flavoured vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 5,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Ciroc Red Berry" data-price="5999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/ciroc-pineapple.jpeg" alt="Ciroc Pineapple" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Ciroc Pineapple ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Ciroc Pineapple</h3>
+                        <p>flavoured vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 5,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Ciroc Pineapple" data-price="5999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/ciroc-coconut.jpeg" alt="Ciroc Coconut" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Ciroc Coconut ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Ciroc Coconut</h3>
+                        <p>flavoured vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 5,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Ciroc Coconut" data-price="5999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/ciroc-vodka.jpeg" alt="Ciroc Snap Frost" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Ciroc Snap Frost ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Ciroc Snap Frost</h3>
+                        <p>plain vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 5,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Ciroc Snap Frost" data-price="5999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/belvedere-pink-grape-fruit.jpeg" alt="Belvedere Pink Grape..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Belvedere Pink Grape... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Belvedere Pink Grape...</h3>
+                        <p>flavoured vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 6,000</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Belvedere Pink Grape..." data-price="6000">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/belvedere-orange.jpeg" alt="Belvedere Orange" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Belvedere Orange ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Belvedere Orange</h3>
+                        <p>flavoured vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 6,000</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Belvedere Orange" data-price="6000">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/belvedere-citrus.jpeg" alt="Belvedere Citrus" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Belvedere Citrus ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Belvedere Citrus</h3>
+                        <p>flavoured vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 6,000</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Belvedere Citrus" data-price="6000">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/belvedere-blood-mary.jpeg" alt="Belvedere Blood Mary" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Belvedere Blood Mary ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Belvedere Blood Mary</h3>
+                        <p>flavoured vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 6,000</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Belvedere Blood Mary" data-price="6000">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/belvedere.jpeg" alt="Belvedere" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Belvedere ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Belvedere</h3>
+                        <p>plain vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 7,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Belvedere" data-price="7999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/absolut-ruby-red.jpeg" alt="Absolut Ruby Red" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Absolut Ruby Red ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Absolut Ruby Red</h3>
+                        <p>flavoured vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 2,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Absolut Ruby Red" data-price="2999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/absolut-raspberry.jpeg" alt="Absolut Raspberry" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Absolut Raspberry ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Absolut Raspberry</h3>
+                        <p>flavoured vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 2,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Absolut Raspberry" data-price="2999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/absolut-peppar.jpeg" alt="Absolut Peppar" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Absolut Peppar ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Absolut Peppar</h3>
+                        <p>flavoured vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 2,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Absolut Peppar" data-price="2999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/absolut-mango.jpeg" alt="Absolut Mango" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Absolut Mango ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Absolut Mango</h3>
+                        <p>flavoured vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 2,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Absolut Mango" data-price="2999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/absolut-mandrin.jpeg" alt="Absolut Mandrin" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Absolut Mandrin ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Absolut Mandrin</h3>
+                        <p>flavoured vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 2,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Absolut Mandrin" data-price="2999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/absolut-kurant.jpeg" alt="Absolut Kurant" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Absolut Kurant ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Absolut Kurant</h3>
+                        <p>flavoured vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 2,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Absolut Kurant" data-price="2999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/absolut-citron.jpeg" alt="Absolut Citron" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Absolut Citron ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Absolut Citron</h3>
+                        <p>flavoured vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 3,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Absolut Citron" data-price="3499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/stolichnaya-.jpeg" alt="Stolichnaya" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Stolichnaya ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Stolichnaya</h3>
+                        <p>plain vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 2,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Stolichnaya" data-price="2999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/seagram's-vodka.jpeg" alt="Seagram'S Vodka" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Seagram'S Vodka ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Seagram'S Vodka</h3>
+                        <p>plain vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 2,000</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Seagram'S Vodka" data-price="2000">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/neon-pineapple.jpeg" alt="Neon Pineapple" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Neon Pineapple ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Neon Pineapple</h3>
+                        <p>flavoured vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 1,600</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Neon Pineapple" data-price="1600">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/neon-lemon.jpeg" alt="Neon Lemon" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Neon Lemon ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Neon Lemon</h3>
+                        <p>flavoured vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 1,600</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Neon Lemon" data-price="1600">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/neon-coffee.jpeg" alt="Neon Coffee" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Neon Coffee ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Neon Coffee</h3>
+                        <p>flavoured vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 1,600</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Neon Coffee" data-price="1600">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/KGB-vodka-caramel.jpeg" alt="Kgb Vodka Caramel Li..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Kgb Vodka Caramel Li... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Kgb Vodka Caramel Li...</h3>
+                        <p>flavoured vodka     | 37%</p>
+                        <p class="cart-item-price mb-4">KES 2,000</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Kgb Vodka Caramel Li..." data-price="2000">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/KGB-vodka.jpeg" alt="Kgb Vodka Classic" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Kgb Vodka Classic ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Kgb Vodka Classic</h3>
+                        <p>plain vodka     | 37%</p>
+                        <p class="cart-item-price mb-4">KES 2,000</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Kgb Vodka Classic" data-price="2000">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/360-double-chocolate-vodka.jpeg" alt="Vodka 360 Double Cho..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Vodka 360 Double Cho... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Vodka 360 Double Cho...</h3>
+                        <p>flavoured vodka     | 35%</p>
+                        <p class="cart-item-price mb-4">KES 1,700</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Vodka 360 Double Cho..." data-price="1700">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/diamond-vodka.jpeg" alt="Diamond Vodka" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Diamond Vodka ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Diamond Vodka</h3>
+                        <p>plain vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 14,000</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Diamond Vodka" data-price="14000">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/ciroc-blue-steel.jpeg" alt="Ciroc Blue Steel" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Ciroc Blue Steel ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Ciroc Blue Steel</h3>
+                        <p>flavoured vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 5,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Ciroc Blue Steel" data-price="5999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/magic-moments.jpeg" alt="Magic Moments" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Magic Moments ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Magic Moments</h3>
+                        <p>plain vodka     | 37.5%</p>
+                        <p class="cart-item-price mb-4">KES 1,700</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Magic Moments" data-price="1700">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/cruz-vintage-black.jpeg" alt="Cruz Vintage Black" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Cruz Vintage Black ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Cruz Vintage Black</h3>
+                        <p>flavoured vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 2,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Cruz Vintage Black" data-price="2999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/skyy-90-vodka.jpeg" alt="Skyy 90 Vodka" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Skyy 90 Vodka ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Skyy 90 Vodka</h3>
+                        <p>plain vodka     | 45%</p>
+                        <p class="cart-item-price mb-4">KES 5,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Skyy 90 Vodka" data-price="5999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/white-mischief-vodka.jpeg" alt="White Mischief Vodka" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: White Mischief Vodka ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>White Mischief Vodka</h3>
+                        <p>plain vodka     | 42%</p>
+                        <p class="cart-item-price mb-4">KES 1,500</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="White Mischief Vodka" data-price="1500">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/crystal-head-vodka.jpeg" alt="Crystal Head Vodka" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Crystal Head Vodka ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Crystal Head Vodka</h3>
+                        <p>plain vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 6,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Crystal Head Vodka" data-price="6499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/absolut-pears.jpeg" alt="Absolut Pears" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Absolut Pears ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Absolut Pears</h3>
+                        <p>flavoured vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 2,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Absolut Pears" data-price="2999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/beluga-gold-line.jpeg" alt="Beluga Gold Line" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Beluga Gold Line ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Beluga Gold Line</h3>
+                        <p>plain vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 25,000</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Beluga Gold Line" data-price="25000">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/beluga-noble-russian.jpeg" alt="Beluga Noble Russian" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Beluga Noble Russian ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Beluga Noble Russian</h3>
+                        <p>plain vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 9,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Beluga Noble Russian" data-price="9999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/cruz-candy-and-vodka-infusion.jpeg" alt="Cruz Candy And Vodka..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Cruz Candy And Vodka... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Cruz Candy And Vodka...</h3>
+                        <p>flavoured vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 2,000</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Cruz Candy And Vodka..." data-price="2000">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/invincible-vodka.jpeg" alt="Invincible Vodka" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Invincible Vodka ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Invincible Vodka</h3>
+                        <p>plain vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 3,500</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Invincible Vodka" data-price="3500">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/hapsburg-absinthe-vodka.jpeg" alt="Hapsburg Absinthe Cl..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Hapsburg Absinthe Cl... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Hapsburg Absinthe Cl...</h3>
+                        <p>flavoured vodka     | 72.5%</p>
+                        <p class="cart-item-price mb-4">KES 6,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Hapsburg Absinthe Cl..." data-price="6499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/yEq-hapsburg absinthe blue casis 89.jpg" alt="Hapsburg Absinthe Bl..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Hapsburg Absinthe Bl... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Hapsburg Absinthe Bl...</h3>
+                        <p>flavoured vodka     | 89.9%</p>
+                        <p class="cart-item-price mb-4">KES 6,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Hapsburg Absinthe Bl..." data-price="6499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/WIC-hapsburg absinthe original 89.jpg" alt="Hapsburg Absinthe Or..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Hapsburg Absinthe Or... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Hapsburg Absinthe Or...</h3>
+                        <p>plain vodka     | 89.9%</p>
+                        <p class="cart-item-price mb-4">KES 6,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Hapsburg Absinthe Or..." data-price="6499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/HFs-hapsburg absinthe red fruit 89.jpg" alt="Hapsburg Absinthe Re..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Hapsburg Absinthe Re... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Hapsburg Absinthe Re...</h3>
+                        <p>flavoured vodka     | 89.9%</p>
+                        <p class="cart-item-price mb-4">KES 6,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Hapsburg Absinthe Re..." data-price="6499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/titos-handmade-vodka.jpeg" alt="Titos Handmade Vodka" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Titos Handmade Vodka ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Titos Handmade Vodka</h3>
+                        <p>plain vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 3,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Titos Handmade Vodka" data-price="3999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/S6K-finlandia vodka.jpg" alt="Finlandia Vodka Orig..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Finlandia Vodka Orig... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Finlandia Vodka Orig...</h3>
+                        <p>plain vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 2,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Finlandia Vodka Orig..." data-price="2999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/medea-vodka.jpeg" alt="Medea Vodka" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Medea Vodka ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Medea Vodka</h3>
+                        <p>plain vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 5,500</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Medea Vodka" data-price="5500">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/vodka-360-mandarin-orange.jpeg" alt="Vodka 360 Mandarin O..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Vodka 360 Mandarin O... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Vodka 360 Mandarin O...</h3>
+                        <p>flavoured vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 1,700</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Vodka 360 Mandarin O..." data-price="1700">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/vodka-360-huckleberry.jpeg" alt="Vodka 360 Huckleberr..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Vodka 360 Huckleberr... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Vodka 360 Huckleberr...</h3>
+                        <p>flavoured vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 1,700</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Vodka 360 Huckleberr..." data-price="1700">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/vodka-360-madagascar--vanilla.jpeg" alt="Vodka 360 Madagascar..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Vodka 360 Madagascar... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Vodka 360 Madagascar...</h3>
+                        <p>flavoured vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 1,700</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Vodka 360 Madagascar..." data-price="1700">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/balvedere-lemon-tea.jpeg" alt="Belvedere Lemon Tea" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Belvedere Lemon Tea ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Belvedere Lemon Tea</h3>
+                        <p>flavoured vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 10,000</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Belvedere Lemon Tea" data-price="10000">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/flirt-vodka-golden-apple.jpeg" alt="Flirt Vodka Golden A..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Flirt Vodka Golden A... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Flirt Vodka Golden A...</h3>
+                        <p>flavoured vodka     | 37%</p>
+                        <p class="cart-item-price mb-4">KES 1,400</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Flirt Vodka Golden A..." data-price="1400">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/KGB-vodka-limon.jpeg" alt="Kgb Vodka Limon" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Kgb Vodka Limon ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Kgb Vodka Limon</h3>
+                        <p>flavoured vodka     | 37%</p>
+                        <p class="cart-item-price mb-4">KES 2,000</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Kgb Vodka Limon" data-price="2000">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/the-botanist-islay-london-dry-gin.jpeg" alt="The Botanist Islay L..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: The Botanist Islay L... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>The Botanist Islay L...</h3>
+                        <p>plain vodka     | 46%</p>
+                        <p class="cart-item-price mb-4">KES 9,993</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="The Botanist Islay L..." data-price="9993">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/the-buck-vodka.jpeg" alt="The Buck Vodka" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: The Buck Vodka ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>The Buck Vodka</h3>
+                        <p>plain vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 3,490</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="The Buck Vodka" data-price="3490">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/danzka-vodka-apple.jpeg" alt="Danzka Vodka Apple" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Danzka Vodka Apple ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Danzka Vodka Apple</h3>
+                        <p>flavoured vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 3,490</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Danzka Vodka Apple" data-price="3490">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/imperia-russian-vodka.jpeg" alt="Imperia Russian Stan..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Imperia Russian Stan... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Imperia Russian Stan...</h3>
+                        <p>plain vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 5,990</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Imperia Russian Stan..." data-price="5990">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/wUm-finlandia platinum.jpg" alt="Finlandia Platinum" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Finlandia Platinum ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Finlandia Platinum</h3>
+                        <p>plain vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 6,990</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Finlandia Platinum" data-price="6990">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/firestarter-vodka.jpeg" alt="Firestarter Vodka" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Firestarter Vodka ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Firestarter Vodka</h3>
+                        <p>plain vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 3,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Firestarter Vodka" data-price="3499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/eiko.jpeg" alt="Eiko" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Eiko ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Eiko</h3>
+                        <p>plain vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 9,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Eiko" data-price="9999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/smirnoff-black-label-vodka.jpeg" alt="Smirnoff Black Label..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Smirnoff Black Label... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Smirnoff Black Label...</h3>
+                        <p>flavoured vodka     | 35%</p>
+                        <p class="cart-item-price mb-4">KES 6,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Smirnoff Black Label..." data-price="6999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/42-below.jpeg" alt="42 Below" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: 42 Below ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>42 Below</h3>
+                        <p>plain vodka     | 42%</p>
+                        <p class="cart-item-price mb-4">KES 7,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="42 Below" data-price="7999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/smirnoff-gold-apple.jpeg" alt="Smirnoff Gold Apple" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Smirnoff Gold Apple ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Smirnoff Gold Apple</h3>
+                        <p>flavoured vodka     | 37.5%</p>
+                        <p class="cart-item-price mb-4">KES 5,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Smirnoff Gold Apple" data-price="5999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/stolichnaya-elit.jpeg" alt="Stolichnaya Elit" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Stolichnaya Elit ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Stolichnaya Elit</h3>
+                        <p>plain vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 12,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Stolichnaya Elit" data-price="12999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/grey-goose-vx.jpeg" alt="Grey Goose Vx" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Grey Goose Vx ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Grey Goose Vx</h3>
+                        <p>plain vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 24,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Grey Goose Vx" data-price="24999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/tanqueray-sterling-vodka.jpeg" alt="Tanqueray Sterling V..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Tanqueray Sterling V... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Tanqueray Sterling V...</h3>
+                        <p>plain vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 6,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Tanqueray Sterling V..." data-price="6499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/roberto-cavali-vodka.jpeg" alt="Roberto Cavali Vodka" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Roberto Cavali Vodka ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Roberto Cavali Vodka</h3>
+                        <p>plain vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 5,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Roberto Cavali Vodka" data-price="5999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/uluvuka-vodka.jpeg" alt="Uluvuka Vodka" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Uluvuka Vodka ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Uluvuka Vodka</h3>
+                        <p>plain vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 6,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Uluvuka Vodka" data-price="6999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/Qsg-finlandia mango.jpg" alt="Finlandia Mango" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Finlandia Mango ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Finlandia Mango</h3>
+                        <p>flavoured vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 2,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Finlandia Mango" data-price="2999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/absolut-level.jpeg" alt="Absolut Level" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Absolut Level ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Absolut Level</h3>
+                        <p>flavoured vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 7,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Absolut Level" data-price="7499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/ketel-one-botanical-peach-&-orange-blossom.jpeg" alt="Ketel One Botanical ..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Ketel One Botanical ... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Ketel One Botanical ...</h3>
+                        <p>flavoured vodka     | 30%</p>
+                        <p class="cart-item-price mb-4">KES 4,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Ketel One Botanical ..." data-price="4999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/jj-whitley-potatoe-vodka.jpeg" alt="Jj Whitley Potatoe V..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Jj Whitley Potatoe V... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Jj Whitley Potatoe V...</h3>
+                        <p>flavoured vodka     | 37.5%</p>
+                        <p class="cart-item-price mb-4">KES 3,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Jj Whitley Potatoe V..." data-price="3999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/stolichnaya-gold-vodka.jpeg" alt="Stolichnaya Gold Vod..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Stolichnaya Gold Vod... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Stolichnaya Gold Vod...</h3>
+                        <p>flavoured vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 3,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Stolichnaya Gold Vod..." data-price="3999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/42-below-pure-vodka.jpeg" alt="42 Below Pure Vodka" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: 42 Below Pure Vodka ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>42 Below Pure Vodka</h3>
+                        <p>plain vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 3,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="42 Below Pure Vodka" data-price="3999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/russian-schick.jpeg" alt="Russian Schick" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Russian Schick ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Russian Schick</h3>
+                        <p>flavoured vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 8,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Russian Schick" data-price="8999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/royal-dragon-superior-russian-vodka-elite.jpeg" alt="Royal Dragon Superio..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Royal Dragon Superio... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Royal Dragon Superio...</h3>
+                        <p>flavoured vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 5,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Royal Dragon Superio..." data-price="5999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/medoff-classic.jpeg" alt="Medoff Classic" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Medoff Classic ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Medoff Classic</h3>
+                        <p>plain vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 2,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Medoff Classic" data-price="2499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/russian-standard-vodka.jpeg" alt="Russian Standard Vod..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Russian Standard Vod... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Russian Standard Vod...</h3>
+                        <p>plain vodka     | 38%</p>
+                        <p class="cart-item-price mb-4">KES 3,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Russian Standard Vod..." data-price="3999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/jj-whitley-rhubarb-vodka.jpeg" alt="Jj Whitley Rhubarb V..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Jj Whitley Rhubarb V... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Jj Whitley Rhubarb V...</h3>
+                        <p>flavoured vodka     | 38.6%</p>
+                        <p class="cart-item-price mb-4">KES 2,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Jj Whitley Rhubarb V..." data-price="2999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/grey-goose-riviera-limited-edition.jpeg" alt="Grey Goose Riviera L..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Grey Goose Riviera L... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Grey Goose Riviera L...</h3>
+                        <p>plain vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 7,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Grey Goose Riviera L..." data-price="7499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/old-cock-caramel-vodka.jpeg" alt="Old Cock Caramel Vod..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Old Cock Caramel Vod... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Old Cock Caramel Vod...</h3>
+                        <p>flavoured vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 3,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Old Cock Caramel Vod..." data-price="3999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/Absolut-Extrakt.jpeg" alt="Absolut Extrakt" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Absolut Extrakt ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Absolut Extrakt</h3>
+                        <p>flavoured vodka     | 35%</p>
+                        <p class="cart-item-price mb-4">KES 3,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Absolut Extrakt" data-price="3499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/Rada-Premium-Classic.jpeg" alt="Rada Premium Classic" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Rada Premium Classic ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Rada Premium Classic</h3>
+                        <p>plain vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 3,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Rada Premium Classic" data-price="3499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/QUS-belvedere intense.jpg" alt="Belvedere Intense" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Belvedere Intense ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Belvedere Intense</h3>
+                        <p>plain vodka     | 50%</p>
+                        <p class="cart-item-price mb-4">KES 9,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Belvedere Intense" data-price="9999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/dts-kozak vodka.jpg" alt="Kozak" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Kozak ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Kozak</h3>
+                        <p>plain vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 2,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Kozak" data-price="2999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/VhG-bols vodka.jpg" alt="Bols Vodka" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Bols Vodka ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Bols Vodka</h3>
+                        <p>plain vodka     | 37.5%</p>
+                        <p class="cart-item-price mb-4">KES 1,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Bols Vodka" data-price="1999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/xfO-grey goose le citron.jpg" alt="Grey Goose Le Citron" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Grey Goose Le Citron ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Grey Goose Le Citron</h3>
+                        <p>flavoured vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 6,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Grey Goose Le Citron" data-price="6499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/Jc0-red army vodka.jpg" alt="Red Army Vodka" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Red Army Vodka ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Red Army Vodka</h3>
+                        <p>plain vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 34,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Red Army Vodka" data-price="34999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/Zoy-kamasutra vodka.jpg" alt="Kamasutra Vodka" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Kamasutra Vodka ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Kamasutra Vodka</h3>
+                        <p>plain vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 2,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Kamasutra Vodka" data-price="2999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/pMc-bottega pure grain vodka.jpg" alt="Bottega Pure Grain V..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Bottega Pure Grain V... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Bottega Pure Grain V...</h3>
+                        <p>flavoured vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 3,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Bottega Pure Grain V..." data-price="3999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/WPR-ciroc summer watermelon.jpg" alt="Ciroc Summer Waterme..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Ciroc Summer Waterme... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Ciroc Summer Waterme...</h3>
+                        <p>flavoured vodka     | 37.5%</p>
+                        <p class="cart-item-price mb-4">KES 6,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Ciroc Summer Waterme..." data-price="6999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/wFY-finlandia grapefruit vodka.jpg" alt="Finlandia Grapefruit" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Finlandia Grapefruit ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Finlandia Grapefruit</h3>
+                        <p>flavoured vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 2,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Finlandia Grapefruit" data-price="2999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/mte-finlandia blackcurrant.jpg" alt="Finlandia Blackcurra..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Finlandia Blackcurra... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Finlandia Blackcurra...</h3>
+                        <p>flavoured vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 2,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Finlandia Blackcurra..." data-price="2999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/iOD-zubrowka bison grass vodka.jpg" alt="Zubrowka Bison Grass" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Zubrowka Bison Grass ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Zubrowka Bison Grass</h3>
+                        <p>plain vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 2,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Zubrowka Bison Grass" data-price="2999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/quf-wuliangye.jpg" alt="Wuliangye" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Wuliangye ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Wuliangye</h3>
+                        <p>plain vodka     | 68%</p>
+                        <p class="cart-item-price mb-4">KES 24,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Wuliangye" data-price="24999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/wqD-absolut exposure.jpg" alt="Absolut Exposure" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Absolut Exposure ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Absolut Exposure</h3>
+                        <p>flavoured vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 3,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Absolut Exposure" data-price="3499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/iMj-russian bear vodka.jpg" alt="Russian Bear Vodka" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Russian Bear Vodka ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Russian Bear Vodka</h3>
+                        <p>plain vodka     | 35%</p>
+                        <p class="cart-item-price mb-4">KES 2,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Russian Bear Vodka" data-price="2499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/gdm-beluga transatlantic racing.jpg" alt="Beluga Transatlantic..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Beluga Transatlantic... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Beluga Transatlantic...</h3>
+                        <p>flavoured vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 11,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Beluga Transatlantic..." data-price="11999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/JQc-ciroc limited edition pomegranate.jpg" alt="Ciroc Limited Editio..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Ciroc Limited Editio... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Ciroc Limited Editio...</h3>
+                        <p>flavoured vodka     | 37.5%</p>
+                        <p class="cart-item-price mb-4">KES 7,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Ciroc Limited Editio..." data-price="7499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/USS-absolut lime.jpg" alt="Absolut Lime" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Absolut Lime ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Absolut Lime</h3>
+                        <p>flavoured vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 3,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Absolut Lime" data-price="3499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/SSF-beluga celebration.jpg" alt="Beluga Celebration" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Beluga Celebration ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Beluga Celebration</h3>
+                        <p>plain vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 9,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Beluga Celebration" data-price="9999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/5a0-potato chopin vodka.jpg" alt="Potato Chopin Vodka" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Potato Chopin Vodka ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Potato Chopin Vodka</h3>
+                        <p>plain vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 5,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Potato Chopin Vodka" data-price="5999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/vxp-roberto cavalli rosemary.jpg" alt="Roberto Cavali Rosem..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Roberto Cavali Rosem... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Roberto Cavali Rosem...</h3>
+                        <p>flavoured vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 9,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Roberto Cavali Rosem..." data-price="9999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/qvs-smirnoff 100.jpg" alt="Smirnoff 100" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Smirnoff 100 ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Smirnoff 100</h3>
+                        <p>plain vodka     | 50%</p>
+                        <p class="cart-item-price mb-4">KES 2,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Smirnoff 100" data-price="2999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/Du0-ciroc peach.jpg" alt="Ciroc Peach" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Ciroc Peach ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Ciroc Peach</h3>
+                        <p>flavoured vodka     | 37.5%</p>
+                        <p class="cart-item-price mb-4">KES 5,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Ciroc Peach" data-price="5999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/ujf-bufalov vodka.jpg" alt="Bufalov French Sugar..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Bufalov French Sugar... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Bufalov French Sugar...</h3>
+                        <p>plain vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 3,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Bufalov French Sugar..." data-price="3999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/ObZ-grey goose la melon.jpg" alt="Grey Goose La Melon" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Grey Goose La Melon ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Grey Goose La Melon</h3>
+                        <p>flavoured vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 6,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Grey Goose La Melon" data-price="6999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/aTX-grey goose la orange.jpg" alt="Grey Goose La Orange" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Grey Goose La Orange ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Grey Goose La Orange</h3>
+                        <p>flavoured vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 6,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Grey Goose La Orange" data-price="6999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/5sE-haku vodka.jpg" alt="Haku Vodka" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Haku Vodka ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Haku Vodka</h3>
+                        <p>plain vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 6,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Haku Vodka" data-price="6999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/iGA-grey goose le poire.jpg" alt="Grey Goose La Poir" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Grey Goose La Poir ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Grey Goose La Poir</h3>
+                        <p>flavoured vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 6,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Grey Goose La Poir" data-price="6999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/T6U-grey goose cherry noir.jpg" alt="Grey Goose Cherry No..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Grey Goose Cherry No... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Grey Goose Cherry No...</h3>
+                        <p>flavoured vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 6,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Grey Goose Cherry No..." data-price="6999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/DFR-belvedere lake bartezek.jpg" alt="Belvedere Single Est..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Belvedere Single Est... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Belvedere Single Est...</h3>
+                        <p>flavoured vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 7,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Belvedere Single Est..." data-price="7999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/zBw-belvedere smoogory forest.jpg" alt="Belvedere Smogory Fo..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Belvedere Smogory Fo... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Belvedere Smogory Fo...</h3>
+                        <p>flavoured vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 7,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Belvedere Smogory Fo..." data-price="7999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/nZq-GREY GOOSE WATERMELON & BASIL.jpg" alt="Grey Goose Watermelo..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Grey Goose Watermelo... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Grey Goose Watermelo...</h3>
+                        <p>flavoured vodka     | 30%</p>
+                        <p class="cart-item-price mb-4">KES 7,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Grey Goose Watermelo..." data-price="7999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/tu2-smirnoff blueberry.jpg" alt="Smirnoff Blueberry" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Smirnoff Blueberry ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Smirnoff Blueberry</h3>
+                        <p>flavoured vodka     | 37%</p>
+                        <p class="cart-item-price mb-4">KES 3,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Smirnoff Blueberry" data-price="3499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/97I-stolichnaya cucumber.jpg" alt="Stolichnaya Cucumber" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Stolichnaya Cucumber ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Stolichnaya Cucumber</h3>
+                        <p>flavoured vodka     | 37.5%</p>
+                        <p class="cart-item-price mb-4">KES 3,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Stolichnaya Cucumber" data-price="3999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/COt-beluga noble night edition.jpg" alt="Beluga Noble Night" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Beluga Noble Night ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Beluga Noble Night</h3>
+                        <p>plain vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 9,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Beluga Noble Night" data-price="9999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/LW2-beluga noble gift box.jpg" alt="Beluga Noble Gift Bo..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Beluga Noble Gift Bo... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Beluga Noble Gift Bo...</h3>
+                        <p>plain vodka     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 9,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Beluga Noble Gift Bo..." data-price="9999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/DbJ-ciroc mango.jpg" alt="Ciroc Mango" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Ciroc Mango ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Ciroc Mango</h3>
+                        <p>flavoured vodka     | 37.5%</p>
+                        <p class="cart-item-price mb-4">KES 5,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Ciroc Mango" data-price="5999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/38P-Wodka Gorbatschow.jpg" alt="Wodka Gorbatschow" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Wodka Gorbatschow ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Wodka Gorbatschow</h3>
+                        <p>plain vodka     | 37.5%</p>
+                        <p class="cart-item-price mb-4">KES 2,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Wodka Gorbatschow" data-price="2999">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo" style="margin-bottom: 2rem;">
+                    <span class="logo-text">KUNJI</span><span class="logo-accent">.LIQUORS</span>
+                </div>
+            </div>
+            <div class="footer-bottom" style="padding-top: 0; border-top: none;">
+                &copy; <span id="current-year"></span> Kunji Liquors. All rights reserved. <br>
+                <small>Drink responsibly. 18+ only.</small>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+    </script>
+    <!-- Cart Drawer -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button class="close-cart-btn" id="close-cart-btn"><i data-lucide="x"></i></button>
+        </div>
+        <div class="cart-items" id="cart-items-container">
+            <!-- Items will be injected here -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total-row">
+                <span>Total:</span>
+                <span id="cart-total-price">KES 0</span>
+            </div>
+            <button class="btn btn-primary full-width" id="checkout-btn">Checkout via WhatsApp</button>
+        </div>
+    </div>
+</body>
+</html>
+
+

@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kunji Liquors - Premium Liquor Store in Nairobi. Deliveries done within Nairobi. Located behind Mountain View mall Waiyakiway.">
+    <title>Kunji Liquors | Premium Liquor Store</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,800;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-text">KUNJI</span><span class="logo-accent">.LIQUORS</span>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#delivery">Delivery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            
+            <a href="#contact" class="btn btn-outline">Order Now</a>
+            
+            <div class="nav-actions">
+                <button class="cart-btn" id="open-cart-btn" aria-label="Open Cart">
+                    <i data-lucide="shopping-cart"></i>
+                    <span class="cart-badge" id="cart-badge">0</span>
+                </button>
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+                    <i data-lucide="sun" class="sun-icon"></i>
+                    <i data-lucide="moon" class="moon-icon"></i>
+                </button>
+                <!-- Mobile Menu Toggle -->
+                <button class="mobile-menu-btn" aria-label="Toggle Menu">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div class="mobile-menu">
+            <ul>
+                <li><a href="#home" class="mobile-link">Home</a></li>
+                <li><a href="#categories" class="mobile-link">Categories</a></li>
+                <li><a href="#delivery" class="mobile-link">Delivery</a></li>
+                <li><a href="#contact" class="mobile-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="corner-sun top-left"></div>
+        <div class="corner-sun top-right"></div>
+        <div class="corner-sun bottom-left"></div>
+        <div class="corner-sun bottom-right"></div>
+        
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="brand-icons fade-in-up">
+                <!-- Using SVG to mimic the line-art glasses and bottles -->
+                <svg width="240" height="80" viewBox="0 0 240 80" fill="none" stroke="var(--clr-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <!-- Glass with ice -->
+                    <path d="M20 25c0 15 10 15 10 25h10c0-10 10-10 10-25H20z" />
+                    <path d="M35 50v10M25 60h20" />
+                    <rect x="25" y="30" width="6" height="6" /> <rect x="35" y="35" width="6" height="6" />
+                    <!-- Champagne flute -->
+                    <path d="M65 15l-5 35h20l-5-35H65z" />
+                    <path d="M75 50v10M65 60h20" />
+                    <circle cx="75" cy="25" r="1.5"/><circle cx="73" cy="35" r="1.5"/><circle cx="77" cy="42" r="1.5"/>
+                    <!-- Wine Bottle -->
+                    <path d="M105 10v15c-5 5-10 10-10 35H125c0-25-5-30-10-35V10h-10z" />
+                    <path d="M95 45h30M95 55h30" />
+                    <!-- Wine Glass -->
+                    <path d="M140 30c0 12 8 20 15 20s15-8 15-20h-30z" />
+                    <path d="M155 50v10M145 60h20" />
+                    <!-- Bottle -->
+                    <path d="M185 15v10c-5 3-5 5-5 35h16c0-30 0-32-5-35V15h-6z" />
+                    <circle cx="188" cy="40" r="3"/>
+                    <!-- Juice/Cocktail -->
+                    <path d="M210 25v35h20V25h-20z" />
+                    <path d="M225 15l-5 10" />
+                    <circle cx="230" cy="18" r="4" />
+                    <rect x="215" y="35" width="6" height="6" /> <rect x="220" y="45" width="6" height="6" />
+                </svg>
+            </div>
+            
+            <h1 class="fade-in-up delay-1 text-accent brand-heading">Serving joy one bottle at a time</h1>
+            <p class="fade-in-up delay-2 brand-subtext">Located: Behind Mountain View mall<br>Park and chill available</p>
+            
+            <div class="hero-buttons fade-in-up delay-3">
+                <a href="#categories" class="btn btn-outline">Browse Collection</a>
+                <a href="tel:0741722339" class="btn btn-primary">
+                    <i data-lucide="phone"></i> 0741722339
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section id="categories" class="categories section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Explore Our <span class="text-accent">Collection</span></h2>
+                <p class="section-subtitle">A curated selection of premium spirits, beers, and more.</p>
+            </div>
+            
+            <div class="categories-grid">
+                <!-- Whiskey -->
+                <div class="category-card whiskey-card">
+                    <div class="card-image-wrapper"></div>
+                    <div class="card-content">
+                        <h3>Whiskey</h3>
+                        <p>Single Malts, Blends & Bourbons</p>
+                        <a href="whiskeys.html" class="card-link">Shop Whiskey <i data-lucide="arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Gin -->
+                <div class="category-card gin-card">
+                    <div class="card-image-wrapper"></div>
+                    <div class="card-content">
+                        <h3>Gin</h3>
+                        <p>London Dry, Botanical & Flavored</p>
+                        <a href="gin.html" class="card-link">Shop Gin <i data-lucide="arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Vodka -->
+                <div class="category-card vodka-card">
+                    <div class="card-image-wrapper"></div>
+                    <div class="card-content">
+                        <h3>Vodka</h3>
+                        <p>Premium, Craft & Flavored</p>
+                        <a href="vodka.html" class="card-link">Shop Vodka <i data-lucide="arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Rum -->
+                <div class="category-card rum-card">
+                    <div class="card-image-wrapper"></div>
+                    <div class="card-content">
+                        <h3>Rum</h3>
+                        <p>White, Dark & Spiced</p>
+                        <a href="rum.html" class="card-link">Shop Rum <i data-lucide="arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Beer -->
+                <div class="category-card beer-card">
+                    <div class="card-image-wrapper"></div>
+                    <div class="card-content">
+                        <h3>Beer</h3>
+                        <p>Local, Imported & Craft</p>
+                        <a href="beer.html" class="card-link">Shop Beer <i data-lucide="arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Tequila -->
+                <div class="category-card tequila-card">
+                    <div class="card-image-wrapper"></div>
+                    <div class="card-content">
+                        <h3>Tequila</h3>
+                        <p>Blanco, Reposado & Añejo</p>
+                        <a href="tequila.html" class="card-link">Shop Tequila <i data-lucide="arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Chasers -->
+                <div class="category-card chaser-card">
+                    <div class="card-image-wrapper"></div>
+                    <div class="card-content">
+                        <h3>Chasers</h3>
+                        <p>Sodas, Tonics & Energy Drinks</p>
+                        <a href="chasers.html" class="card-link">Shop Chasers <i data-lucide="arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Park and Chill Section -->
+    <section id="chill" class="chill section-padding">
+        <div class="container chill-container">
+            <div class="chill-content">
+                <h2>Park and <span class="text-accent">Chill</span> <i data-lucide="glass-water"></i></h2>
+                <p>Not just a liquor store, but an experience. Stop by, park up, and enjoy our premium selection in a relaxed, secure environment.</p>
+                <ul class="chill-features">
+                    <li><i data-lucide="check-circle-2"></i> Safe & Secure Parking</li>
+                    <li><i data-lucide="check-circle-2"></i> Great Vibes & Music</li>
+                    <li><i data-lucide="check-circle-2"></i> Cold Drinks Ready</li>
+                </ul>
+                <a href="#contact" class="btn btn-primary mt-4">Visit Us Today</a>
+            </div>
+            <div class="chill-image">
+                <div class="glass-card">
+                    <div class="opening-hours">
+                        <h3>Opening Hours</h3>
+                        <p>Everyday: <strong>10:00 AM - 9:00 PM</strong></p>
+                        <div class="divider"></div>
+                        <p class="small-text">We are open 7 days a week to serve you the best.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Delivery & Contact Section -->
+    <section id="contact" class="contact section-padding">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <h2 class="section-title">Get In Touch</h2>
+                    <p class="mb-4">Need a delivery or looking for a specific bottle? Contact us directly!</p>
+                    
+                    <div class="info-item">
+                        <div class="icon-box">
+                            <i data-lucide="phone"></i>
+                        </div>
+                        <div>
+                            <h4>Call Us</h4>
+                            <p>0741722339</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="icon-box">
+                            <i data-lucide="truck"></i>
+                        </div>
+                        <div>
+                            <h4>Delivery</h4>
+                            <p>Done within Nairobi</p>
+                        </div>
+                    </div>
+                    
+                    <a href="https://maps.app.goo.gl/qw1NRJBeFTpYpFfUA" target="_blank" class="info-item">
+                        <div class="icon-box">
+                            <i data-lucide="map-pin"></i>
+                        </div>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Located behind Mountain View mall, Waiyaki Way</p>
+                        </div>
+                    </a>
+
+                    <div class="social-links">
+                        <a href="https://instagram.com/kunji.liquors" target="_blank" class="social-btn" aria-label="Instagram">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-instagram"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Map / Action form -->
+                <div class="contact-action">
+                    <div class="delivery-card">
+                        <h3>Fast Delivery Within Nairobi</h3>
+                        <p>Call or WhatsApp to place your order now.</p>
+                        <a href="https://wa.me/254741722339" class="btn btn-primary full-width" target="_blank">
+                            <i data-lucide="message-circle"></i> WhatsApp Now
+                        </a>
+                        <a href="tel:0741722339" class="btn btn-secondary full-width mt-2">
+                            <i data-lucide="phone"></i> Call 0741 722 339
+                        </a>
+                        
+                        <a href="https://maps.app.goo.gl/qw1NRJBeFTpYpFfUA" target="_blank" class="mt-4 map-placeholder">
+                            <div class="map-illustration">
+                                <i data-lucide="map"></i>
+                                <span>Mountain View Mall, Waiyaki Way</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-text">KUNJI</span><span class="logo-accent">.LIQUORS</span>
+                </div>
+                <p>Premium liquor store on Waiyaki Way. Delivering the best spirits right to your door.</p>
+            </div>
+            <div class="footer-bottom">
+                &copy; <span id="current-year"></span> Kunji Liquors. All rights reserved. <br>
+                <small>Drink responsibly. 18+ only.</small>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+    </script>
+    <!-- Cart Drawer -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button class="close-cart-btn" id="close-cart-btn"><i data-lucide="x"></i></button>
+        </div>
+        <div class="cart-items" id="cart-items-container">
+            <!-- Items will be injected here -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total-row">
+                <span>Total:</span>
+                <span id="cart-total-price">KES 0</span>
+            </div>
+            <button class="btn btn-primary full-width" id="checkout-btn">Checkout via WhatsApp</button>
+        </div>
+    </div>
+</body>
+</html>
+
+

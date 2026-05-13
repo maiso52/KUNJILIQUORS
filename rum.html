@@ -1,0 +1,1693 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kunji Liquors - Available Rum">
+    <title>Available Rum | Kunji Liquors</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,800;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+</head>
+<body class="items-bg">
+    
+    <!-- Navigation -->
+        <nav class="navbar scrolled" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-text">KUNJI</span><span class="logo-accent">.LIQUORS</span>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#categories">Categories</a></li>
+                <li><a href="index.html#delivery">Delivery</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+            
+            <a href="index.html#contact" class="btn btn-outline">Order Now</a>
+            
+            <div class="nav-actions">
+                <button class="cart-btn" id="open-cart-btn" aria-label="Open Cart">
+                    <i data-lucide="shopping-cart"></i>
+                    <span class="cart-badge" id="cart-badge">0</span>
+                </button>
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+                    <i data-lucide="sun" class="sun-icon"></i>
+                    <i data-lucide="moon" class="moon-icon"></i>
+                </button>
+                <!-- Mobile Menu Toggle -->
+                <button class="mobile-menu-btn" aria-label="Toggle Menu">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div class="mobile-menu">
+            <ul>
+                <li><a href="index.html#home" class="mobile-link">Home</a></li>
+                <li><a href="index.html#categories" class="mobile-link">Categories</a></li>
+                <li><a href="index.html#delivery" class="mobile-link">Delivery</a></li>
+                <li><a href="index.html#contact" class="mobile-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <h1 class="brand-heading text-accent">Available Rum</h1>
+            <p class="brand-subtext" style="margin-bottom: 0;">Our curated selection of premium rums.</p>
+            <a href="index.html" class="card-link mt-4" style="display:inline-flex;"><i data-lucide="arrow-left"></i> Back to Home</a>
+        </div>
+    </header>
+
+    <!-- Products Grid -->
+    <section class="section-padding">
+        <div class="container">
+                        <div class="sort-container">
+                <label for="sort-select">Sort By:</label>
+                <select id="sort-select" class="sort-select">
+                    <option value="default">Default</option>
+                    <option value="price-asc">Price: Low to High</option>
+                    <option value="price-desc">Price: High to Low</option>
+                    <option value="name-asc">Name: A to Z</option>
+                    <option value="name-desc">Name: Z to A</option>
+                </select>
+            </div>
+            <div class="categories-grid" style="grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));">
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/pOG-captain morgan spiced gold.jpg" alt="Captain Morgan Spice..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Captain Morgan Spice... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Captain Morgan Spice...</h3>
+                        <p>spiced rum     | 35%</p>
+                        <p class="cart-item-price mb-4">KES 2,799</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Captain Morgan Spice..." data-price="2799">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/captain-morgan-black.jpeg" alt="Captain Morgan Dark" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Captain Morgan Dark ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Captain Morgan Dark</h3>
+                        <p>black rum     | 35%</p>
+                        <p class="cart-item-price mb-4">KES 2,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Captain Morgan Dark" data-price="2999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/malibu-caribbean-rum.jpeg" alt="Malibu Caribbean Rum" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Malibu Caribbean Rum ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Malibu Caribbean Rum</h3>
+                        <p>white rum     | 21%</p>
+                        <p class="cart-item-price mb-4">KES 3,000</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Malibu Caribbean Rum" data-price="3000">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/myers-rum.jpeg" alt="Myers Rum" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Myers Rum ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Myers Rum</h3>
+                        <p>dark rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 3,000</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Myers Rum" data-price="3000">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/lambs-navy-rum.jpeg" alt="Lambs Navy Rum" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Lambs Navy Rum ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Lambs Navy Rum</h3>
+                        <p>navy rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 3,500</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Lambs Navy Rum" data-price="3500">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/old-monk-rum.jpeg" alt="Old Monk Rum" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Old Monk Rum ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Old Monk Rum</h3>
+                        <p>dark rum     | 42%</p>
+                        <p class="cart-item-price mb-4">KES 1,799</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Old Monk Rum" data-price="1799">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/gold-of-mauritius.jpeg" alt="Gold Of Mauritius" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Gold Of Mauritius ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Gold Of Mauritius</h3>
+                        <p>dark rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 4,000</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Gold Of Mauritius" data-price="4000">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/26T-bacardi carta blanca superior white rum.jpg" alt="Bacardi White Carta ..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Bacardi White Carta ... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Bacardi White Carta ...</h3>
+                        <p>white rum     | 37%</p>
+                        <p class="cart-item-price mb-4">KES 2,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Bacardi White Carta ..." data-price="2999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/Wt0-bacardi black carta negra.jpg" alt="Bacardi Black Carta ..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Bacardi Black Carta ... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Bacardi Black Carta ...</h3>
+                        <p>black rum     | 37%</p>
+                        <p class="cart-item-price mb-4">KES 2,799</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Bacardi Black Carta ..." data-price="2799">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/bacardi-gold.jpeg" alt="Bacardi Gold" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Bacardi Gold ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Bacardi Gold</h3>
+                        <p>gold rum     | 37%</p>
+                        <p class="cart-item-price mb-4">KES 2,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Bacardi Gold" data-price="2999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/bacardi-oro.jpeg" alt="Bacardi Oro" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Bacardi Oro ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Bacardi Oro</h3>
+                        <p>gold rum     | 37%</p>
+                        <p class="cart-item-price mb-4">KES 2,400</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Bacardi Oro" data-price="2400">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/i1z-bacardi spiced rum.jpg" alt="Bacardi Spiced" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Bacardi Spiced ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Bacardi Spiced</h3>
+                        <p>spiced rum     | 37%</p>
+                        <p class="cart-item-price mb-4">KES 2,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Bacardi Spiced" data-price="2999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/negrita-bardinet-rum.jpeg" alt="Negrita Bardinet Rum" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Negrita Bardinet Rum ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Negrita Bardinet Rum</h3>
+                        <p>spiced rum     | 37%</p>
+                        <p class="cart-item-price mb-4">KES 2,500</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Negrita Bardinet Rum" data-price="2500">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/pyrat-rum.jpeg" alt="Pyrat Xo Reserve Rum" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Pyrat Xo Reserve Rum ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Pyrat Xo Reserve Rum</h3>
+                        <p>premium aged rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 6,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Pyrat Xo Reserve Rum" data-price="6499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/havana-club-especial.jpeg" alt="Havana Club Especial" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Havana Club Especial ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Havana Club Especial</h3>
+                        <p>gold rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 2,500</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Havana Club Especial" data-price="2500">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/havana-club-7-years.jpeg" alt="Havana Club 7 Years" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Havana Club 7 Years ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Havana Club 7 Years</h3>
+                        <p>premium aged rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 4,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Havana Club 7 Years" data-price="4999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/new-groove-silver-.jpeg" alt="New Grove Silver" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: New Grove Silver ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>New Grove Silver</h3>
+                        <p>white rum     | 42%</p>
+                        <p class="cart-item-price mb-4">KES 2,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="New Grove Silver" data-price="2499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/new-groove-spiced-rum.jpeg" alt="New Grove Spiced Rum" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: New Grove Spiced Rum ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>New Grove Spiced Rum</h3>
+                        <p>spiced rum     | 37%</p>
+                        <p class="cart-item-price mb-4">KES 2,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="New Grove Spiced Rum" data-price="2499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/old-nick-golden-rum.jpeg" alt="Old Nick Golden Rum" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Old Nick Golden Rum ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Old Nick Golden Rum</h3>
+                        <p>gold rum     | 37%</p>
+                        <p class="cart-item-price mb-4">KES 2,000</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Old Nick Golden Rum" data-price="2000">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/old-nick-white-rum.jpeg" alt="Old Nick White Rum" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Old Nick White Rum ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Old Nick White Rum</h3>
+                        <p>white rum     | 37%</p>
+                        <p class="cart-item-price mb-4">KES 2,000</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Old Nick White Rum" data-price="2000">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/havana-club-anejo-3-years.jpeg" alt="Havana Club Anejo 3 ..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Havana Club Anejo 3 ... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Havana Club Anejo 3 ...</h3>
+                        <p>white rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 3,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Havana Club Anejo 3 ..." data-price="3999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/bumbu-rum.jpeg" alt="Bumbu Rum" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Bumbu Rum ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Bumbu Rum</h3>
+                        <p>dark rum     | 35%</p>
+                        <p class="cart-item-price mb-4">KES 6,995</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Bumbu Rum" data-price="6995">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/bacardi-8-years.jpeg" alt="Bacardi 8 Years" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Bacardi 8 Years ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Bacardi 8 Years</h3>
+                        <p>premium aged rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 5,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Bacardi 8 Years" data-price="5999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/captain-morgan-white-spiced-rum.jpeg" alt="Captain Morgan White..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Captain Morgan White... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Captain Morgan White...</h3>
+                        <p>spiced rum     | 35%</p>
+                        <p class="cart-item-price mb-4">KES 2,600</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Captain Morgan White..." data-price="2600">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/Ron-Zacapa-Centenario-Sistema-Solera-23-Rum.jpeg" alt="Ron Zacapa Centenari..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Ron Zacapa Centenari... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Ron Zacapa Centenari...</h3>
+                        <p>premium aged rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 12,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Ron Zacapa Centenari..." data-price="12999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/ron-zacapa-amber-12-years.jpeg" alt="Ron Zacapa Amber 12 ..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Ron Zacapa Amber 12 ... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Ron Zacapa Amber 12 ...</h3>
+                        <p>premium aged rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 8,000</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Ron Zacapa Amber 12 ..." data-price="8000">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/Ron-Zacapa-Edicion-Negra.jpeg" alt="Ron Zacapa Edicion N..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Ron Zacapa Edicion N... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Ron Zacapa Edicion N...</h3>
+                        <p>premium aged rum     | 43%</p>
+                        <p class="cart-item-price mb-4">KES 20,000</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Ron Zacapa Edicion N..." data-price="20000">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/Mount-Gay-Silver.jpeg" alt="Mount Gay Silver" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Mount Gay Silver ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Mount Gay Silver</h3>
+                        <p>white rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 4,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Mount Gay Silver" data-price="4999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/Mount-Gay-Extra-Old.jpeg" alt="Mount Gay Extra Old" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Mount Gay Extra Old ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Mount Gay Extra Old</h3>
+                        <p>premium aged rum     | 43%</p>
+                        <p class="cart-item-price mb-4">KES 10,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Mount Gay Extra Old" data-price="10999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/Mount-Gay-Black-Barrel.jpeg" alt="Mount Gay Black Barr..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Mount Gay Black Barr... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Mount Gay Black Barr...</h3>
+                        <p>black rum     | 43%</p>
+                        <p class="cart-item-price mb-4">KES 7,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Mount Gay Black Barr..." data-price="7999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/Mount-Gay-Eclipse.jpeg" alt="Mount Gay Eclipse" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Mount Gay Eclipse ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Mount Gay Eclipse</h3>
+                        <p>dark rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 4,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Mount Gay Eclipse" data-price="4999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/Dos-Maderas-Ron-Anejo.jpeg" alt="Dos Maderas Ron Anej..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Dos Maderas Ron Anej... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Dos Maderas Ron Anej...</h3>
+                        <p>spiced rum     | 37.5%</p>
+                        <p class="cart-item-price mb-4">KES 9,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Dos Maderas Ron Anej..." data-price="9999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/captain-morgan-black-spiced-rum.jpeg" alt="Captain Morgan Black..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Captain Morgan Black... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Captain Morgan Black...</h3>
+                        <p>spiced rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 3,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Captain Morgan Black..." data-price="3999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/appleton-estate-signature-blend-jamaican-rum.jpeg" alt="Appleton Estate Sign..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Appleton Estate Sign... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Appleton Estate Sign...</h3>
+                        <p>gold rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 7,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Appleton Estate Sign..." data-price="7499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/appleton-estate-rare-blend-12-years.jpeg" alt="Appleton Estate Rare..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Appleton Estate Rare... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Appleton Estate Rare...</h3>
+                        <p>spiced rum     | 43%</p>
+                        <p class="cart-item-price mb-4">KES 7,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Appleton Estate Rare..." data-price="7499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/the-kraken-black-spiced-rum.jpeg" alt="The Kraken Black Spi..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: The Kraken Black Spi... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>The Kraken Black Spi...</h3>
+                        <p>spiced rum     | 47%</p>
+                        <p class="cart-item-price mb-4">KES 5,199</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="The Kraken Black Spi..." data-price="5199">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/botafogo-spiced-rum.jpeg" alt="Botafogo Spiced Rum" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Botafogo Spiced Rum ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Botafogo Spiced Rum</h3>
+                        <p>spiced rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 2,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Botafogo Spiced Rum" data-price="2999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/single-cane-estate-rum-worthy-park.jpeg" alt="Single Cane Estate R..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Single Cane Estate R... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Single Cane Estate R...</h3>
+                        <p>dark rum     | 63%</p>
+                        <p class="cart-item-price mb-4">KES 5,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Single Cane Estate R..." data-price="5499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/brugal-reserve-anejo.jpeg" alt="Brugal Reserve Anejo" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Brugal Reserve Anejo ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Brugal Reserve Anejo</h3>
+                        <p>spiced rum     | 43%</p>
+                        <p class="cart-item-price mb-4">KES 4,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Brugal Reserve Anejo" data-price="4999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/cruzan-aged-rum.jpeg" alt="Cruzan Aged Rum" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Cruzan Aged Rum ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Cruzan Aged Rum</h3>
+                        <p>gold rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 3,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Cruzan Aged Rum" data-price="3999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/bon-bon-chocolate-rum.jpeg" alt="Bon Bon Chocolate Ru..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Bon Bon Chocolate Ru... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Bon Bon Chocolate Ru...</h3>
+                        <p>dark rum     | 37%</p>
+                        <p class="cart-item-price mb-4">KES 2,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Bon Bon Chocolate Ru..." data-price="2999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/sailor-jerry-spiced-rum.jpeg" alt="Sailor Jerry Spiced ..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Sailor Jerry Spiced ... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Sailor Jerry Spiced ...</h3>
+                        <p>spiced rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 4,500</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Sailor Jerry Spiced ..." data-price="4500">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/bacardi-limon.jpeg" alt="Bacardi Limon" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Bacardi Limon ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Bacardi Limon</h3>
+                        <p>white rum     | 35%</p>
+                        <p class="cart-item-price mb-4">KES 3,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Bacardi Limon" data-price="3499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/icL-ron zacapa xo.jpg" alt="Ron Zacapa Xo" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Ron Zacapa Xo ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Ron Zacapa Xo</h3>
+                        <p>premium aged rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 28,000</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Ron Zacapa Xo" data-price="28000">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/don-papa-rum.jpeg" alt="Don Papa Rum" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Don Papa Rum ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Don Papa Rum</h3>
+                        <p>premium aged rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 9,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Don Papa Rum" data-price="9999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/Takamaka-White.jpeg" alt="Takamaka White" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Takamaka White ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Takamaka White</h3>
+                        <p>white rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 3,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Takamaka White" data-price="3999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/Takamaka-St-Andre.jpeg" alt="Takamaka St Andre" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Takamaka St Andre ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Takamaka St Andre</h3>
+                        <p>premium aged rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 11,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Takamaka St Andre" data-price="11999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/Takamaka-Spiced.jpeg" alt="Takamaka Spiced" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Takamaka Spiced ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Takamaka Spiced</h3>
+                        <p>spiced rum     | 38%</p>
+                        <p class="cart-item-price mb-4">KES 9,300</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Takamaka Spiced" data-price="9300">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/1FK-spytail rum.jpg" alt="Spytail Rum" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Spytail Rum ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Spytail Rum</h3>
+                        <p>black rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 3,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Spytail Rum" data-price="3499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/fzm-diplomatico mantuano rum.jpg" alt="Diplomatico Mantuano" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Diplomatico Mantuano ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Diplomatico Mantuano</h3>
+                        <p>premium aged rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 3,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Diplomatico Mantuano" data-price="3999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/HYd-diplomatico reserva exclusiva rum.jpg" alt="Diplomatico Reserva ..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Diplomatico Reserva ... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Diplomatico Reserva ...</h3>
+                        <p>premium aged rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 9,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Diplomatico Reserva ..." data-price="9999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/aV8-diplomatico planas rum.jpg" alt="Diplomatico Planas" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Diplomatico Planas ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Diplomatico Planas</h3>
+                        <p>premium aged rum     | 47%</p>
+                        <p class="cart-item-price mb-4">KES 9,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Diplomatico Planas" data-price="9999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/U3w-plantation grande reserve.jpg" alt="Plantation Grande Re..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Plantation Grande Re... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Plantation Grande Re...</h3>
+                        <p>premium aged rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 5,799</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Plantation Grande Re..." data-price="5799">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/6uf-plantation barbados 5 year.jpg" alt="Plantation Barbados ..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Plantation Barbados ... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Plantation Barbados ...</h3>
+                        <p>premium aged rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 5,299</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Plantation Barbados ..." data-price="5299">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/BoU-plantation pineapple rum.jpg" alt="Plantation Pineapple..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Plantation Pineapple... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Plantation Pineapple...</h3>
+                        <p>spiced rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 6,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Plantation Pineapple..." data-price="6499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/6Vd-plantation trinidad original dark rum.jpg" alt="Plantation Trinidad ..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Plantation Trinidad ... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Plantation Trinidad ...</h3>
+                        <p>dark rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 5,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Plantation Trinidad ..." data-price="5999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/cFe-cargo cult dry spiced rum.jpg" alt="Cargo Cult Spiced Ru..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Cargo Cult Spiced Ru... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Cargo Cult Spiced Ru...</h3>
+                        <p>spiced rum     | 38.5%</p>
+                        <p class="cart-item-price mb-4">KES 4,550</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Cargo Cult Spiced Ru..." data-price="4550">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/Ys5-zacapa reserva limitada.jpg" alt="Zacapa Reserva Limit..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Zacapa Reserva Limit... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Zacapa Reserva Limit...</h3>
+                        <p>premium aged rum     | 45%</p>
+                        <p class="cart-item-price mb-4">KES 14,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Zacapa Reserva Limit..." data-price="14499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/x1B-wild tiger india spiced rum.jpg" alt="Wild Tiger Indian Sp..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Wild Tiger Indian Sp... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Wild Tiger Indian Sp...</h3>
+                        <p>spiced rum     | 38%</p>
+                        <p class="cart-item-price mb-4">KES 3,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Wild Tiger Indian Sp..." data-price="3999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/oNY-takamaka coco rum.jpg" alt="Takamaka Coco" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Takamaka Coco ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Takamaka Coco</h3>
+                        <p>white rum     | 25%</p>
+                        <p class="cart-item-price mb-4">KES 4,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Takamaka Coco" data-price="4999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/uL0-takamaka extra noir rum.jpg" alt="Takamaka Extra Noir" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Takamaka Extra Noir ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Takamaka Extra Noir</h3>
+                        <p>dark rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 4,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Takamaka Extra Noir" data-price="4999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/Ius-angostura 3 year old reserva white rum.jpg" alt="Angostura Reserva 3 ..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Angostura Reserva 3 ... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Angostura Reserva 3 ...</h3>
+                        <p>white rum     | 37.5%</p>
+                        <p class="cart-item-price mb-4">KES 2,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Angostura Reserva 3 ..." data-price="2499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/ITU-malibu black rum.jpg" alt="Malibu Black" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Malibu Black ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Malibu Black</h3>
+                        <p>black rum     | 35%</p>
+                        <p class="cart-item-price mb-4">KES 2,800</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Malibu Black" data-price="2800">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/99w-angostura superior gold 5 years.jpg" alt="Angostura Superior G..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Angostura Superior G... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Angostura Superior G...</h3>
+                        <p>gold rum     | 37.5%</p>
+                        <p class="cart-item-price mb-4">KES 3,200</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Angostura Superior G..." data-price="3200">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/vPn-bumbu xo.jpg" alt="Bumbu Xo" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Bumbu Xo ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Bumbu Xo</h3>
+                        <p>dark rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 9,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Bumbu Xo" data-price="9999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/08m-bacardi gran reserva especial 16.jpg" alt="Bacardi Reserva Espe..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Bacardi Reserva Espe... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Bacardi Reserva Espe...</h3>
+                        <p>premium aged rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 24,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Bacardi Reserva Espe..." data-price="24999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/XMQ-bacardi anejo cuatro 4 years gold rum.jpg" alt="Bacardi Anejo Cuatro..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Bacardi Anejo Cuatro... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Bacardi Anejo Cuatro...</h3>
+                        <p>premium aged rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 4,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Bacardi Anejo Cuatro..." data-price="4999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/iPA-dead man's coconut rum.jpg" alt="Dead Man'S Fingers C..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Dead Man'S Fingers C... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Dead Man'S Fingers C...</h3>
+                        <p>spiced rum     | 37.5%</p>
+                        <p class="cart-item-price mb-4">KES 2,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Dead Man'S Fingers C..." data-price="2499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/QNo-dead man's fingers coffee rum.jpg" alt="Dead Man'S Finger Co..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Dead Man'S Finger Co... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Dead Man'S Finger Co...</h3>
+                        <p>spiced rum     | 37.5%</p>
+                        <p class="cart-item-price mb-4">KES 2,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Dead Man'S Finger Co..." data-price="2499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/Akm-teeda 5 years japanese rum.jpg" alt="Teeda 5 Years Craft ..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Teeda 5 Years Craft ... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Teeda 5 Years Craft ...</h3>
+                        <p>40%</p>
+                        <p class="cart-item-price mb-4">KES 9,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Teeda 5 Years Craft ..." data-price="9999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/819-botafogo black.jpg" alt="Botafogo Black Rum" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Botafogo Black Rum ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Botafogo Black Rum</h3>
+                        <p>black rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 2,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Botafogo Black Rum" data-price="2999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/Tul-botafogo white rum.jpg" alt="Botafogo White Rum" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Botafogo White Rum ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Botafogo White Rum</h3>
+                        <p>white rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 2,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Botafogo White Rum" data-price="2999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/NZ2-lambs navy spiced rum.jpg" alt="Lambs Navy Spiced Ru..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Lambs Navy Spiced Ru... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Lambs Navy Spiced Ru...</h3>
+                        <p>spiced rum     | 30%</p>
+                        <p class="cart-item-price mb-4">KES 3,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Lambs Navy Spiced Ru..." data-price="3999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/Tza-bacardi black razz raspberry rum.jpg" alt="Bacardi Black Razz R..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Bacardi Black Razz R... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Bacardi Black Razz R...</h3>
+                        <p>spiced rum     | 32%</p>
+                        <p class="cart-item-price mb-4">KES 3,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Bacardi Black Razz R..." data-price="3999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/INM-bacardi mojito.jpg" alt="Bacardi Mojito" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Bacardi Mojito ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Bacardi Mojito</h3>
+                        <p>spiced rum     | 15%</p>
+                        <p class="cart-item-price mb-4">KES 2,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Bacardi Mojito" data-price="2999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/hFR-bacardi ginger.jpg" alt="Bacardi Ginger" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Bacardi Ginger ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Bacardi Ginger</h3>
+                        <p>spiced rum     | 32%</p>
+                        <p class="cart-item-price mb-4">KES 3,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Bacardi Ginger" data-price="3999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/zt1-bacardi mango.jpg" alt="Bacardi Mango" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Bacardi Mango ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Bacardi Mango</h3>
+                        <p>spiced rum     | 32%</p>
+                        <p class="cart-item-price mb-4">KES 3,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Bacardi Mango" data-price="3999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/Svi-old monk the legend.jpg" alt="Old Monk The Legend" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Old Monk The Legend ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Old Monk The Legend</h3>
+                        <p>dark rum     | 42.8%</p>
+                        <p class="cart-item-price mb-4">KES 2,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Old Monk The Legend" data-price="2499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/Ukg-rock rum white espresso.jpg" alt="Rock Rum White Espre..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Rock Rum White Espre... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Rock Rum White Espre...</h3>
+                        <p>white rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 7,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Rock Rum White Espre..." data-price="7499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/wBc-rum chata.jpg" alt="Rum Chata" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Rum Chata ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Rum Chata</h3>
+                        <p>white rum     | 13.8%</p>
+                        <p class="cart-item-price mb-4">KES 8,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Rum Chata" data-price="8499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/aKj-kiyomi japanese rum.jpg" alt="Kiyomi Japanese Rum" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Kiyomi Japanese Rum ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Kiyomi Japanese Rum</h3>
+                        <p>white rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 8,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Kiyomi Japanese Rum" data-price="8999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/EvW-rhum longueteau.jpg" alt="Rhum Longueteau 50" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Rhum Longueteau 50 ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Rhum Longueteau 50</h3>
+                        <p>white rum     | 50%</p>
+                        <p class="cart-item-price mb-4">KES 3,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Rhum Longueteau 50" data-price="3999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/xJm-captain morgan private stock.jpg" alt="Captain Morgan Priva..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Captain Morgan Priva... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Captain Morgan Priva...</h3>
+                        <p>spiced rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 9,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Captain Morgan Priva..." data-price="9499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/AcA-amrut two indies rum.jpg" alt="Amrut Two Indies Rum" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Amrut Two Indies Rum ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Amrut Two Indies Rum</h3>
+                        <p>dark rum     | 42.8%</p>
+                        <p class="cart-item-price mb-4">KES 3,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Amrut Two Indies Rum" data-price="3499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/14I-angostura 1824 12 years.jpg" alt="Angostura 1824 12 Ye..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Angostura 1824 12 Ye... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Angostura 1824 12 Ye...</h3>
+                        <p>dark rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 10,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Angostura 1824 12 Ye..." data-price="10999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/xtC-kirk and sweeney 23 years.jpg" alt="Kirk And Sweeney 23 ..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Kirk And Sweeney 23 ... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Kirk And Sweeney 23 ...</h3>
+                        <p>premium aged rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 9,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Kirk And Sweeney 23 ..." data-price="9999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/4Gz-rum malecon 12 years.jpg" alt="Rum Malecon 12 Years" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Rum Malecon 12 Years ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Rum Malecon 12 Years</h3>
+                        <p>dark rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 7,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Rum Malecon 12 Years" data-price="7499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/rZE-angostura 1919.jpg" alt="Angostura 1919" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Angostura 1919 ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Angostura 1919</h3>
+                        <p>premium aged rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 7,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Angostura 1919" data-price="7499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/Bql-brugal gran reserva xv.jpg" alt="Brugal Gran Reserva ..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Brugal Gran Reserva ... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Brugal Gran Reserva ...</h3>
+                        <p>spiced rum     | 38%</p>
+                        <p class="cart-item-price mb-4">KES 5,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Brugal Gran Reserva ..." data-price="5999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/XuX-brugal extra viejo.jpg" alt="Brugal Extra Viejo" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Brugal Extra Viejo ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Brugal Extra Viejo</h3>
+                        <p>spiced rum     | 43%</p>
+                        <p class="cart-item-price mb-4">KES 5,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Brugal Extra Viejo" data-price="5999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/5Fl-wray & nephew waterproof rum.jpg" alt="Wray & Nephew Overpr..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Wray & Nephew Overpr... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Wray & Nephew Overpr...</h3>
+                        <p>white rum     | 63%</p>
+                        <p class="cart-item-price mb-4">KES 6,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Wray & Nephew Overpr..." data-price="6499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/S90-captain morgan sliced apple.jpg" alt="Captain Morgan Slice..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Captain Morgan Slice... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Captain Morgan Slice...</h3>
+                        <p>spiced rum     | 37%</p>
+                        <p class="cart-item-price mb-4">KES 2,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Captain Morgan Slice..." data-price="2999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/FNm-captain morgan mango & pineapple.jpg" alt="Captain Morgan Mango..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Captain Morgan Mango... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Captain Morgan Mango...</h3>
+                        <p>spiced rum     | 37%</p>
+                        <p class="cart-item-price mb-4">KES 2,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Captain Morgan Mango..." data-price="2999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/Q8W-matusalem gran reserva 15 years.jpg" alt="Matusalem Gran Reser..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Matusalem Gran Reser... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Matusalem Gran Reser...</h3>
+                        <p>premium aged rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 5,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Matusalem Gran Reser..." data-price="5999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/ASB-flor de can rum 7 years gran reserva.jpg" alt="Flor De Cana Rum 7 Y..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Flor De Cana Rum 7 Y... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Flor De Cana Rum 7 Y...</h3>
+                        <p>premium aged rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 5,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Flor De Cana Rum 7 Y..." data-price="5999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/mcb-flor de can rum 12 years.jpg" alt="Flor De Cana Rum 12 ..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Flor De Cana Rum 12 ... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Flor De Cana Rum 12 ...</h3>
+                        <p>premium aged rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 5,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Flor De Cana Rum 12 ..." data-price="5999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/mbe-dictador 12 years .jpg" alt="Dictador 12 Years" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Dictador 12 Years ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Dictador 12 Years</h3>
+                        <p>premium aged rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 7,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Dictador 12 Years" data-price="7499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/NdG-dictador 20 years .jpg" alt="Dictador 20 Years" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Dictador 20 Years ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Dictador 20 Years</h3>
+                        <p>premium aged rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 9,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Dictador 20 Years" data-price="9999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/qa4-bayou reserve rum.jpg" alt="Bayou Reserve Rum" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Bayou Reserve Rum ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Bayou Reserve Rum</h3>
+                        <p>dark rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 5,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Bayou Reserve Rum" data-price="5499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/9l0-pussers gunpowder proof rum.jpg" alt="Pussers Gunpowder Pr..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Pussers Gunpowder Pr... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Pussers Gunpowder Pr...</h3>
+                        <p>navy rum     | 54.5%</p>
+                        <p class="cart-item-price mb-4">KES 5,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Pussers Gunpowder Pr..." data-price="5999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/X2F-yellow snake jamaican amber rum.jpg" alt="Yellow Snake Jamaica..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Yellow Snake Jamaica... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Yellow Snake Jamaica...</h3>
+                        <p>dark rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 5,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Yellow Snake Jamaica..." data-price="5999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/8TR-anacaona gran reserva rum.jpg" alt="Anacaona Gran Reserv..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Anacaona Gran Reserv... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Anacaona Gran Reserv...</h3>
+                        <p>dark rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 5,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Anacaona Gran Reserv..." data-price="5999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/0dy-el dorado 21 year old rum.jpg" alt="El Dorado 21Years Ol..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: El Dorado 21Years Ol... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>El Dorado 21Years Ol...</h3>
+                        <p>premium aged rum     | 43%</p>
+                        <p class="cart-item-price mb-4">KES 19,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="El Dorado 21Years Ol..." data-price="19999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/tLX-el dorado 15 year old rum.jpg" alt="El Dorado 15 Years O..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: El Dorado 15 Years O... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>El Dorado 15 Years O...</h3>
+                        <p>premium aged rum     | 43%</p>
+                        <p class="cart-item-price mb-4">KES 9,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="El Dorado 15 Years O..." data-price="9999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/B1m-pussers rum 15 years.jpg" alt="Pussers Rum 15 Years..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Pussers Rum 15 Years... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Pussers Rum 15 Years...</h3>
+                        <p>premium aged rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 14,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Pussers Rum 15 Years..." data-price="14999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/38T-el ron prohibido solera great reserva 15 years.jpg" alt="El Ron Prohibido Sol..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: El Ron Prohibido Sol... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>El Ron Prohibido Sol...</h3>
+                        <p>premium aged rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 7,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="El Ron Prohibido Sol..." data-price="7999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/5s3-plantation xo 20 years.jpg" alt="Plantation Xo 20 Yea..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Plantation Xo 20 Yea... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Plantation Xo 20 Yea...</h3>
+                        <p>dark rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 9,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Plantation Xo 20 Yea..." data-price="9999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/NfW-CAPEL PISCO DOUBLE DESTILADO ESPECIAL.jpg" alt="Capel Pisco Double D..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Capel Pisco Double D... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Capel Pisco Double D...</h3>
+                        <p>gold rum     | 35%</p>
+                        <p class="cart-item-price mb-4">KES 3,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Capel Pisco Double D..." data-price="3999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/x5f-ANGOSTURA 1787 15YRS.jpg" alt="Angostura 1787 15 Ye..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Angostura 1787 15 Ye... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Angostura 1787 15 Ye...</h3>
+                        <p>premium aged rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 17,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Angostura 1787 15 Ye..." data-price="17999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/M98-BACARDI BIG APPLE.jpg" alt="Bacardi Big Apple" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Bacardi Big Apple ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Bacardi Big Apple</h3>
+                        <p>spiced rum     | 32%</p>
+                        <p class="cart-item-price mb-4">KES 3,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Bacardi Big Apple" data-price="3999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/E8p-DOORY'S XO BARBADOS.jpg" alt="Doorly'S Xo Barbados" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Doorly'S Xo Barbados ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Doorly'S Xo Barbados</h3>
+                        <p>premium aged rum     | 43%</p>
+                        <p class="cart-item-price mb-4">KES 8,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Doorly'S Xo Barbados" data-price="8999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/SiE-EMPEROR MAURITIAN HERITAGE RUM.jpg" alt="Emperor Mauritian He..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Emperor Mauritian He... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Emperor Mauritian He...</h3>
+                        <p>gold rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 6,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Emperor Mauritian He..." data-price="6999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/82I-EMPEROR MAURITIAN SHERRY RUM.jpg" alt="Emperor Mauritian Sh..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Emperor Mauritian Sh... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Emperor Mauritian Sh...</h3>
+                        <p>gold rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 6,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Emperor Mauritian Sh..." data-price="6999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/XR2-EMPEROR PRI.jpg" alt="Emperor Mauritian Ru..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Emperor Mauritian Ru... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Emperor Mauritian Ru...</h3>
+                        <p>spiced rum     | 42%</p>
+                        <p class="cart-item-price mb-4">KES 19,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Emperor Mauritian Ru..." data-price="19999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/lzS-GOSLINGS BLACK SEAL RUM.jpg" alt="Goslings Black Seal ..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Goslings Black Seal ... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Goslings Black Seal ...</h3>
+                        <p>dark rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 5,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Goslings Black Seal ..." data-price="5499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/Qx0-MALECON RARE PROOF 13YR.jpg" alt="Malecon Rare Proof 1..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Malecon Rare Proof 1... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Malecon Rare Proof 1...</h3>
+                        <p>premium aged rum     | 50.5%</p>
+                        <p class="cart-item-price mb-4">KES 9,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Malecon Rare Proof 1..." data-price="9999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/jWX-MALECON RSV 12YO.jpg" alt="Malecon Reserva 12 Y..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Malecon Reserva 12 Y... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Malecon Reserva 12 Y...</h3>
+                        <p>premium aged rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 6,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Malecon Reserva 12 Y..." data-price="6999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/o2j-Prohibido Habanero 12YO Rum.jpg" alt="Prohibido Habanero 1..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Prohibido Habanero 1... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Prohibido Habanero 1...</h3>
+                        <p>premium aged rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 5,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Prohibido Habanero 1..." data-price="5499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/shh-SAINT JAMES ROYAL AMBRE.jpg" alt="Saint James Royal Am..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Saint James Royal Am... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Saint James Royal Am...</h3>
+                        <p>gold rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 3,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Saint James Royal Am..." data-price="3999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/020-SAINT JAMES XO VIEUX AGRICOLE.jpg" alt="Saint James Xo Vieux..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Saint James Xo Vieux... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Saint James Xo Vieux...</h3>
+                        <p>premium aged rum     | 43%</p>
+                        <p class="cart-item-price mb-4">KES 10,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Saint James Xo Vieux..." data-price="10999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/lH2-SANTA TERESA 1796.jpg" alt="Santa Teresa 1796" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Santa Teresa 1796 ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Santa Teresa 1796</h3>
+                        <p>gold rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 9,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Santa Teresa 1796" data-price="9999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/EEW-SANTA TERESA GRAN RESERVA.jpg" alt="Santa Teresa Gran Re..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Santa Teresa Gran Re... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Santa Teresa Gran Re...</h3>
+                        <p>gold rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 5,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Santa Teresa Gran Re..." data-price="5499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/Dbh-SANTO DOMINGO ANACAONA.jpg" alt="Santo Domingo Anacao..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Santo Domingo Anacao... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Santo Domingo Anacao...</h3>
+                        <p>dark rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 5,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Santo Domingo Anacao..." data-price="5499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/OQm-TURQUOISE BAY MAURITIUS.jpg" alt="Turquoise Bay Maurit..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Turquoise Bay Maurit... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Turquoise Bay Maurit...</h3>
+                        <p>dark rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 5,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Turquoise Bay Maurit..." data-price="5499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/wiq-YELLOW SNAKE JAMAICA.jpg" alt="Yellow Snake Jamaica" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Yellow Snake Jamaica ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Yellow Snake Jamaica</h3>
+                        <p>gold rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 5,499</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Yellow Snake Jamaica" data-price="5499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/ZbA-bahari rum kenya.jpg" alt="Bahari Rum" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Bahari Rum ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Bahari Rum</h3>
+                        <p>spiced rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 6,500</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Bahari Rum" data-price="6500">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/bA6-images (40).jpeg" alt="Plantation Oftd" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Plantation Oftd ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Plantation Oftd</h3>
+                        <p>dark rum     | 69%</p>
+                        <p class="cart-item-price mb-4">KES 7,500</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Plantation Oftd" data-price="7500">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/LPF-Fen Chiew Baijiu 500ml.jpg" alt="Fen Chiew Baijiu" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Fen Chiew Baijiu ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Fen Chiew Baijiu</h3>
+                        <p>white rum     | 53%</p>
+                        <p class="cart-item-price mb-4">KES 5,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Fen Chiew Baijiu" data-price="5999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/2CB-don papa masskara.jpg" alt="Don Papa Masskara" onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Don Papa Masskara ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Don Papa Masskara</h3>
+                        <p>dark rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 11,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Don Papa Masskara" data-price="11999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image img-placeholder">
+                        <img src="https://ik.imagekit.io/cprvr2lhot/yEo-Bacardi Facundo Eximo Rum.jpg" alt="Bacardi Facundo Exim..." onerror="this.style.display='none'; this.parentElement.innerText='[ Image: Bacardi Facundo Exim... ]';">
+                    </div>
+                    <div class="product-info">
+                        <h3>Bacardi Facundo Exim...</h3>
+                        <p>dark rum     | 40%</p>
+                        <p class="cart-item-price mb-4">KES 19,999</p>
+                        <button class="btn btn-outline full-width add-to-cart-btn" data-name="Bacardi Facundo Exim..." data-price="19999">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo" style="margin-bottom: 2rem;">
+                    <span class="logo-text">KUNJI</span><span class="logo-accent">.LIQUORS</span>
+                </div>
+            </div>
+            <div class="footer-bottom" style="padding-top: 0; border-top: none;">
+                &copy; <span id="current-year"></span> Kunji Liquors. All rights reserved. <br>
+                <small>Drink responsibly. 18+ only.</small>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+    </script>
+    <!-- Cart Drawer -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button class="close-cart-btn" id="close-cart-btn"><i data-lucide="x"></i></button>
+        </div>
+        <div class="cart-items" id="cart-items-container">
+            <!-- Items will be injected here -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total-row">
+                <span>Total:</span>
+                <span id="cart-total-price">KES 0</span>
+            </div>
+            <button class="btn btn-primary full-width" id="checkout-btn">Checkout via WhatsApp</button>
+        </div>
+    </div>
+</body>
+</html>
+
+
